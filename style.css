@@ -633,3 +633,71 @@ img {
   color: var(--muted);
   text-decoration: underline;
 }
+
+/* ---------- related-posts（関連モデルコース） ---------- */
+
+.article-body .related-posts {
+  margin: 30px 0 10px;
+  padding: 18px 18px 8px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.article-body .related-posts h2 {
+  margin: 0 0 12px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 16px;
+  color: var(--accent-dark);
+}
+
+.article-body .related-posts ul.related-posts__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.article-body .related-posts .related-posts__item {
+  margin: 0;
+}
+
+.related-posts .related-posts__item > a {
+  display: block;
+  height: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.related-posts .related-posts__item > a:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+
+.related-posts .related-posts__area {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.related-posts .related-posts__title {
+  display: block;
+  font-weight: 600;
+  color: var(--text);
+}
+
+@media (max-width: 640px) {
+  .article-body .related-posts ul.related-posts__list {
+    grid-template-columns: 1fr;
+  }
+}

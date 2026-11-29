@@ -44,4 +44,4 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
-Sitemap: https://tfwe73.github.io/lrki1111/sitemap.xml
+Sitemap: https://tfwe73.github.io/sitemap.xml
