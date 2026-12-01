@@ -2149,33 +2149,79 @@
         </div>
       </section>
 
+      <section class="finder" id="finder" aria-labelledby="finder-title" hidden>
+        <div class="finder__head">
+          <h2 class="finder__title" id="finder-title">161本から、行きたい旅を探す</h2>
+          <p class="finder__lead">エリア・日程・キーワードで絞り込めます。気になる記事が見つかったら、そのままプランへどうぞ。</p>
+        </div>
+        <div class="finder__field">
+          <label class="finder__label" for="finder-q">キーワード</label>
+          <div class="finder__search-row">
+            <input class="finder__input" id="finder-q" type="search" placeholder="例：温泉／京都／ドライブ／日帰り" autocomplete="off" enterkeyhint="search">
+            <button class="finder__reset" id="finder-reset" type="button">クリア</button>
+          </div>
+        </div>
+        <div class="finder__field">
+          <span class="finder__label" id="finder-area-label">エリア</span>
+          <div class="finder__chips" role="group" aria-labelledby="finder-area-label">
+            <button class="chip is-active" type="button" data-area="all" aria-pressed="true">すべて</button>
+            <button class="chip" type="button" data-area="hokkaido_tohoku" aria-pressed="false">北海道・東北</button>
+            <button class="chip" type="button" data-area="kanto_koshinetsu" aria-pressed="false">関東・甲信越</button>
+            <button class="chip" type="button" data-area="chubu_hokuriku" aria-pressed="false">中部・北陸</button>
+            <button class="chip" type="button" data-area="kansai" aria-pressed="false">関西</button>
+            <button class="chip" type="button" data-area="chugoku_shikoku" aria-pressed="false">中国・四国</button>
+            <button class="chip" type="button" data-area="kyushu_okinawa" aria-pressed="false">九州・沖縄</button>
+            <button class="chip" type="button" data-area="poikatsu" aria-pressed="false">ポイ活</button>
+          </div>
+        </div>
+        <div class="finder__field">
+          <span class="finder__label" id="finder-days-label">日程</span>
+          <div class="finder__chips" role="group" aria-labelledby="finder-days-label">
+            <button class="chip is-active" type="button" data-days="all" aria-pressed="true">すべて</button>
+            <button class="chip" type="button" data-days="daytrip" aria-pressed="false">日帰り</button>
+            <button class="chip" type="button" data-days="1n2d" aria-pressed="false">1泊2日</button>
+            <button class="chip" type="button" data-days="2n3d" aria-pressed="false">2泊3日以上</button>
+          </div>
+        </div>
+        <p class="finder__count" id="finder-count" role="status" aria-live="polite">全161本を表示中</p>
+      </section>
+
+      <section class="guide-banner" id="guide">
+        <div class="guide-banner__body">
+          <span class="tag">旅の準備ガイド</span>
+          <h2>持ち物チェックリストと、予約前のお得な準備</h2>
+          <p>日帰り・1泊2日・ドライブ旅別の持ち物リストと、宿・新幹線・航空券・現地体験・旅行グッズを少しでも安く整える手順を1ページにまとめました。</p>
+        </div>
+        <a class="btn-primary guide-banner__btn" href="guides/travel-prep-and-deals.html">ガイドを読む →</a>
+      </section>
+
       <section class="posts-section" id="trend">
         <h2 class="section-heading">いま伸びているテーマ別プラン</h2>
         <p class="section-lead">混雑回避の「ずらし旅」、電車完結の温泉ひとり旅、昭和レトロ散策、移動費を抑える週末コスパ旅。検索やSNSで需要が伸びている切り口の4本です。</p>
 
         <div class="post-grid">
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">京都（宇治・伏見・大原）</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/kyoto-zurashi-hidden-plan.html">【混雑回避】オーバーツーリズムを避ける「早朝×穴場エリア」京都ずらし旅プラン</a></h3>
             <p>東山と嵐山を思い切って外し、宇治・伏見・大原へ。早朝と夕方だけ定番を押さえる、疲れない京都の回り方です。</p>
             <a class="read-more" href="posts/kyoto-zurashi-hidden-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">熱海・修善寺（静岡）</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/onsen-hitoritabi-plan.html">【一人旅トレンド】東京から週末に行ける「大人の温泉ひとり旅」モデルコース</a></h3>
             <p>熱海で海と美術館、修善寺で竹林と温泉。電車だけで完結する、一人でも気楽な週末温泉旅の組み方です。</p>
             <a class="read-more" href="posts/onsen-hitoritabi-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">熱海・伊東（静岡）</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/retro-shotengai-atami-plan.html">【昭和レトロ×映え】Z世代〜大人まで人気の熱海・伊東レトロ温泉街＆食べ歩き1泊2日プラン</a></h3>
             <p>起雲閣に東海館、レトロ喫茶と商店街の食べ歩き。昭和の面影を残す熱海・伊東を、混む前に歩く1泊2日です。</p>
             <a class="read-more" href="posts/retro-shotengai-atami-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">熱海・伊東（静岡）</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/weekend-budget-trip-plan.html">【タイパ＆コスパ旅】1泊2日で満足度MAX！移動費を抑えて贅沢する国内週末旅の組み立て方</a></h3>
@@ -2190,735 +2236,735 @@
         <p class="section-lead">関東近郊の日帰り・1泊から、国内の定番2泊3日まで。すべて「プラン → 実際の回り方 → 予約のポイ活」の3段構成です。</p>
 
         <div class="post-grid">
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">箱根・神奈川</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/hakone-1n2d-plan.html">【1泊2日】箱根ゴールデンコース王道プラン｜朝の動線と混雑回避のリアル体験記</a></h3>
             <p>ロマンスカーで箱根湯本へ。登山電車・ケーブルカー・ロープウェイ・海賊船を乗り継ぐ王道ルートを、混む時間を外す順番で組み直しました。</p>
             <a class="read-more" href="posts/hakone-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">鎌倉・江の島</span>
             <div class="post-meta">2026.11.22 · 日帰り</div>
             <h3><a href="posts/kamakura-daytrip-plan.html">【日帰り】鎌倉・江の島を江ノ電で巡る王道散歩モデルコース</a></h3>
             <p>江の島で海としらす、午後は鎌倉へ戻って小町通りと鶴岡八幡宮。江ノ電の混雑を避ける乗り順と、歩き疲れない回り方をまとめました。</p>
             <a class="read-more" href="posts/kamakura-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">軽井沢・長野</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/karuizawa-1n2d-plan.html">【1泊2日】軽井沢・旧軽銀座とハルニレテラスを巡る自然満喫プラン</a></h3>
             <p>新幹線で約1時間の避暑地へ。レンタサイクルで旧軽と雲場池、2日目は星野エリアのハルニレテラス。坂と気温の注意点も正直に書きます。</p>
             <a class="read-more" href="posts/karuizawa-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">日光・栃木</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/nikko-1n2d-plan.html">【1泊2日】日光東照宮と中禅寺湖を無理なく回る歴史＆自然プラン</a></h3>
             <p>1日目は世界遺産の社寺をじっくり、2日目はいろは坂を上って中禅寺湖と華厳の滝へ。バスの時間と紅葉期の渋滞を見越した組み方です。</p>
             <a class="read-more" href="posts/nikko-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">京都</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/kyoto-1n2d-plan.html">【1泊2日】京都・嵐山と東山を混雑を避けて歩く王道モデルコース</a></h3>
             <p>早朝の竹林、午後はバスを避けて東山へ、夕方の清水寺。人の多い京都で「時間をずらす」だけで快適になる歩き方をまとめました。</p>
             <a class="read-more" href="posts/kyoto-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">金沢・石川</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/kanazawa-1n2d-plan.html">【1泊2日】金沢・兼六園とひがし茶屋街を巡る徒歩＆バス旅プラン</a></h3>
             <p>北陸新幹線で約2時間半。近江町市場からひがし茶屋街、2日目は開園直後の兼六園へ。城下町のバス路線を使いこなすコツ付きです。</p>
             <a class="read-more" href="posts/kanazawa-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">伊勢・三重</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/ise-1n2d-plan.html">【1泊2日】伊勢神宮（外宮・内宮）とおかげ横丁を巡るお参り旅プラン</a></h3>
             <p>外宮から内宮へ、昔ながらの順番で参拝。早朝参拝の気持ちよさと、おかげ横丁の食べ歩きを両立させる時間配分を紹介します。</p>
             <a class="read-more" href="posts/ise-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">福岡・博多</span>
             <div class="post-meta">2026.11.22 · 1泊2日</div>
             <h3><a href="posts/fukuoka-1n2d-plan.html">【1泊2日】福岡・博多と太宰府天満宮をコンパクトに楽しむ旅プラン</a></h3>
             <p>空港から地下鉄ですぐ着く街で、太宰府参拝・博多の街歩き・屋台まで。移動が短いぶん、中身を濃くできる1泊2日の組み方です。</p>
             <a class="read-more" href="posts/fukuoka-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">札幌・小樽・北海道</span>
             <div class="post-meta">2026.11.22 · 2泊3日</div>
             <h3><a href="posts/sapporo-otaru-2n3d-plan.html">【2泊3日】札幌・小樽を電車で巡るグルメ＆街歩きプラン</a></h3>
             <p>レンタカーなしでも回れる、駅中心の北海道旅。小樽運河は午前中に、夜はすすきのへ。冬の路面と服装の注意もまとめています。</p>
             <a class="read-more" href="posts/sapporo-otaru-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">沖縄本島</span>
             <div class="post-meta">2026.11.22 · 2泊3日</div>
             <h3><a href="posts/okinawa-2n3d-plan.html">【2泊3日】沖縄本島・那覇と美ら海水族館を無理なく回るドライブ旅プラン</a></h3>
             <p>那覇の街と美ら海を欲張らずに両立。水族館は開館直後、移動は午前中に済ませる。レンタカー旅の時間の使い方を具体的に書きました。</p>
             <a class="read-more" href="posts/okinawa-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">広島・宮島</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/hiroshima-miyajima-1n2d-plan.html">【1泊2日】広島・宮島 平和記念公園と厳島神社を巡る王道プラン｜潮とフェリーの時間割</a></h3>
             <p>初日は平和記念公園と資料館、午後から宮島へ渡って厳島神社。2日目は朝の大鳥居と弥山。フェリーと潮の時間を軸に組み直した1泊2日です。</p>
             <a class="read-more" href="posts/hiroshima-miyajima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">長崎</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/nagasaki-1n2d-plan.html">【1泊2日】長崎 坂の街を路面電車で巡るプラン｜グラバー園と稲佐山の夜景</a></h3>
             <p>路面電車で坂の街を上り下り。初日は出島からグラバー園、夜は稲佐山の夜景。2日目は平和公園と眼鏡橋。乗り物と歩く量を調整した1泊2日です。</p>
             <a class="read-more" href="posts/nagasaki-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">神戸・有馬温泉</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/kobe-arima-1n2d-plan.html">【1泊2日】神戸・有馬温泉 港町散歩と日本三古湯をはしごするプラン</a></h3>
             <p>初日は異人館と港、夕方から有馬温泉へ。2日目は外湯をはしごして、六甲有馬ロープウェーで山を越えて帰る。坂と温泉の1泊2日です。</p>
             <a class="read-more" href="posts/kobe-arima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">松本・上高地・長野</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/matsumoto-kamikochi-1n2d-plan.html">【1泊2日】松本城と上高地 北アルプスの入口を歩くプラン｜バスの時間割付き</a></h3>
             <p>初日は国宝松本城と城下町、2日目は朝一番のバスで上高地へ。大正池から河童橋、明神池を歩く。バスの時間がすべてのプランです。</p>
             <a class="read-more" href="posts/matsumoto-kamikochi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="daytrip">
             <span class="area-tag">倉敷・岡山</span>
             <div class="post-meta">2026.11.23 · 日帰り</div>
             <h3><a href="posts/kurashiki-okayama-daytrip-plan.html">【日帰り】倉敷美観地区と岡山後楽園 白壁と庭園を一日で歩くプラン</a></h3>
             <p>午前は岡山城と後楽園、午後はJRで16分の倉敷へ。白壁の町を歩いて川舟に乗り、大原美術館を見る。電車だけで完結する日帰りプランです。</p>
             <a class="read-more" href="posts/kurashiki-okayama-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">仙台・松島</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/sendai-matsushima-1n2d-plan.html">【1泊2日】仙台・松島 杜の都と日本三景をはしごするプラン｜仙石線で40分</a></h3>
             <p>初日はるーぷる仙台で瑞鳳殿と仙台城跡、夜は牛タン。2日目は仙石線で松島へ渡り、遊覧船・五大堂・瑞巌寺・円通院。新幹線で行ける東北の定番1泊2日です。</p>
             <a class="read-more" href="posts/sendai-matsushima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">松山・道後温泉</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/matsuyama-dogo-1n2d-plan.html">【1泊2日】松山・道後温泉 坊っちゃん列車と松山城を巡るプラン｜坂と湯の町</a></h3>
             <p>初日は道後温泉本館でひと風呂、午後は松山城へ。夜は湯けむりの温泉街。2日目は朝風呂と坊っちゃん列車。坂と路面電車で回る1泊2日です。</p>
             <a class="read-more" href="posts/matsuyama-dogo-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">高山・白川郷</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/takayama-shirakawago-1n2d-plan.html">【1泊2日】高山・白川郷 合掌造りの里と飛騨の町並みを歩くプラン｜バスの時間割付き</a></h3>
             <p>初日は高山の古い町並みと陣屋、夜は飛騨牛。2日目は朝市のあとバスで白川郷へ渡り、展望台と合掌造りを歩く。バスの時刻が旅の骨格になります。</p>
             <a class="read-more" href="posts/takayama-shirakawago-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">別府・由布院</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/beppu-yufuin-1n2d-plan.html">【1泊2日】別府・由布院 地獄めぐりと朝霧の金鱗湖をめぐるプラン</a></h3>
             <p>初日は別府で7つの地獄をめぐり、鉄輪温泉に1泊。2日目は朝の由布院へ移り、金鱗湖と湯の坪街道を歩いて博多へ抜ける。湯けむりの1泊2日です。</p>
             <a class="read-more" href="posts/beppu-yufuin-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">高松・直島</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/takamatsu-naoshima-art-1n2d-plan.html">【1泊2日】高松・直島 アートの島と栗林公園を渡るプラン｜船と予約の時間割</a></h3>
             <p>初日は高松からフェリーで直島へ渡り、地中美術館とベネッセハウス。島に1泊して、2日目は本村の家プロジェクトと栗林公園。船と予約がすべてのプランです。</p>
             <a class="read-more" href="posts/takamatsu-naoshima-art-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">名古屋・犬山</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/nagoya-inuyama-1n2d-plan.html">【1泊2日】名古屋・犬山 城と町歩きをはしごするプラン｜名鉄特急で25分</a></h3>
             <p>初日は名古屋城の本丸御殿と大須商店街、夜は手羽先。2日目は名鉄特急で25分の犬山へ渡り、国宝天守と城下町の食べ歩き、有楽苑の国宝茶室まで。城下町の匂いを嗅ぎながら歩ける1泊2日です。</p>
             <a class="read-more" href="posts/nagoya-inuyama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">出雲・松江</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/izumo-matsue-1n2d-plan.html">【1泊2日】出雲大社と松江 縁結びと宍道湖をめぐるプラン｜一畑電車でつなぐ</a></h3>
             <p>初日は出雲大社に参拝し、稲佐の浜と神門通りを歩いて一畑電車で松江へ。2日目は松江城の天守と堀川のこたつ船、八重垣神社の鏡の池占い。しじみ汁で締める山陰の1泊2日です。</p>
             <a class="read-more" href="posts/izumo-matsue-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">函館・大沼</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/hakodate-onuma-1n2d-plan.html">【1泊2日】函館と大沼 夜景と朝市、湖の散策まで詰め込むプラン｜函館本線で30分</a></h3>
             <p>初日は朝市で海鮮丼、五稜郭タワー、元町の坂道、夜は函館山の夜景。2日目は函館本線で30〜50分の大沼へ渡り、湖の島を歩いて帰る。海と坂と湖が1泊で揃うプランです。</p>
             <a class="read-more" href="posts/hakodate-onuma-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">青森・奥入瀬</span>
             <div class="post-meta">2026.11.23 · 2泊3日</div>
             <h3><a href="posts/aomori-oirase-towadako-2n3d-plan.html">【2泊3日】青森・奥入瀬・十和田湖 渓流を歩いて湖に泊まるプラン｜JRバスで乗り継ぐ</a></h3>
             <p>初日は三内丸山遺跡とねぶたの家、2日目は八甲田を越えて奥入瀬渓流を3時間歩き、十和田湖に泊まる。3日目は乙女の像と十和田神社を見てバスで戻る。紅葉の終わりから雪の始まりを狙うプランです。</p>
             <a class="read-more" href="posts/aomori-oirase-towadako-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">高知・桂浜</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/kochi-katsurahama-hirome-1n2d-plan.html">【1泊2日】高知・桂浜とひろめ市場 龍馬とカツオをめぐるプラン｜空港バス25分</a></h3>
             <p>初日はひろめ市場で昼を食べ、高知城と帯屋町を歩いて夜はカツオのたたき。2日目はバスで桂浜へ渡り、龍馬記念館と太平洋を見て帰る。食と歴史が半々の1泊2日です。</p>
             <a class="read-more" href="posts/kochi-katsurahama-hirome-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">鹿児島・桜島・指宿</span>
             <div class="post-meta">2026.11.23 · 2泊3日</div>
             <h3><a href="posts/kagoshima-sakurajima-ibusuki-2n3d-plan.html">【2泊3日】鹿児島・桜島と指宿 砂むし温泉に入るプラン｜フェリー15分とたまて箱51分</a></h3>
             <p>初日は仙巌園からフェリーで桜島へ渡り、湯之平展望所と足湯。2日目は指宿のたまて箱で51分、砂に埋まって温まる砂むし温泉と西大山駅。3日目は知覧で平和会館と武家屋敷。フェリー代250円から始まる南国の3日間です。</p>
             <a class="read-more" href="posts/kagoshima-sakurajima-ibusuki-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">盛岡・角館・乳頭温泉</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/morioka-kakunodate-nyuto-1n2d-plan.html">【1泊2日】盛岡・角館と乳頭温泉 武家屋敷と秘湯をめぐるプラン｜新幹線で44分</a></h3>
             <p>初日は盛岡でわんこそばを食べ、新幹線で44分の角館へ。黒板塀の武家屋敷を歩き、田沢湖からバスで乳頭温泉郷へ入って秘湯に泊まる。2日目は朝風呂と田沢湖、たつこ像を見て帰る。移動はすべて鉄道とバスで完結します。</p>
             <a class="read-more" href="posts/morioka-kakunodate-nyuto-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">富良野・美瑛</span>
             <div class="post-meta">2026.11.23 · 2泊3日</div>
             <h3><a href="posts/biei-furano-2n3d-drive-plan.html">【2泊3日】富良野・美瑛 丘とラベンダーの王道ドライブプラン｜7月の見頃と混雑の避け方</a></h3>
             <p>旭川空港でレンタカーを借り、美瑛の丘を時計回りに走って白金温泉泊。2日目は朝の青い池から望岳台、午後にファーム富田のラベンダー。3日目は四季彩の丘を経て空港へ。1日100km弱、走るより止まる時間を長く取る3日間です。</p>
             <a class="read-more" href="posts/biei-furano-2n3d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">福井・東尋坊・永平寺</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/fukui-tojinbo-eiheiji-1n2d-plan.html">【1泊2日】福井・東尋坊と永平寺 断崖と禅の一日、恐竜博物館まで｜レンタカーで回る</a></h3>
             <p>初日は永平寺の回廊を歩き、門前でそば。午後に東尋坊の断崖と遊覧船、三国湊を抜けてあわら温泉に泊まる。2日目は恐竜博物館で骨格を見て福井駅へ。車があれば1日で3つがつながる、欲張りな北陸の1泊2日です。</p>
             <a class="read-more" href="posts/fukui-tojinbo-eiheiji-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">静岡・寸又峡・大井川</span>
             <div class="post-meta">2026.11.23 · 1泊2日</div>
             <h3><a href="posts/sumatakyo-oigawa-1n2d-plan.html">【1泊2日】静岡・寸又峡と大井川鐵道 夢の吊り橋までの乗り継ぎプラン｜朝6時半が勝負</a></h3>
             <p>新金谷から大井川本線に乗り、家山で町営バス、千頭で寸又峡行きバスへ。3回乗り継いで山の温泉に入り、翌朝6時半に吊り橋へ。エメラルド色のダム湖に架かる長さ90mの橋を、誰もいない時間に渡るための1泊2日です。</p>
             <a class="read-more" href="posts/sumatakyo-oigawa-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">奈良・奈良公園・法隆寺</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/nara-todaiji-kasuga-1n2d-plan.html">【1泊2日】奈良・東大寺と春日大社 朝の公園から歩くプラン｜近鉄難波から快速急行40分</a></h3>
             <p>初日は興福寺から東大寺、春日大社へと奈良公園の中心を歩き、ならまちの町家に泊まる。2日目は人の少ない朝の公園を散歩してから、法隆寺へ足を延ばす。移動は近鉄と徒歩だけで、拝観料は千円札を多めに持っていくと安心です。</p>
             <a class="read-more" href="posts/nara-todaiji-kasuga-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">山口・萩・秋吉台</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/hagi-akiyoshido-1n2d-plan.html">【1泊2日】山口・萩と秋芳洞 鍾乳洞と幕末の城下町をバスでつなぐプラン｜新山口から60分</a></h3>
             <p>新山口からバスで秋芳洞へ入り、1kmの鍾乳洞を歩いて秋吉台のカルスト台地へ。午後のバスで萩に出て、城下町の町並みと海の幸を味わう。2日目は指月公園の萩城跡と、松下村塾のある松陰神社をまわる。移動はすべて路線バスで完結します。</p>
             <a class="read-more" href="posts/hagi-akiyoshido-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">和歌山・高野山・熊野</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/koyasan-kumano-hongu-1n2d-plan.html">【1泊2日】高野山と熊野本宮 聖地巡礼バスで結ぶプラン｜火曜と水曜は運休</a></h3>
             <p>初日は特急こうやとケーブルカーで高野山へ上がり、壇上伽藍と奥之院を歩いて宿坊に泊まる。2日目は朝の勤行のあと、1日1本の聖地巡礼バスで4時間半かけて熊野本宮へ。158段の石段を上がって本宮大社と大斎原を参拝し、紀伊田辺から特急で帰る。</p>
             <a class="read-more" href="posts/koyasan-kumano-hongu-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">熊本・阿蘇・黒川温泉</span>
             <div class="post-meta">2026.11.24 · 2泊3日</div>
             <h3><a href="posts/aso-kurokawa-onsen-2n3d-plan.html">【2泊3日】阿蘇と黒川温泉 火口の規制を見ながら組むプラン｜入湯手形1,500円で3湯</a></h3>
             <p>初日は空港から阿蘇山上へ上がり、草千里の草原を歩いて麓に泊まる。2日目は阿蘇神社の門前町から九州横断バスで黒川温泉へ入り、入湯手形で露天風呂を3つはしご。3日目は朝湯のあと熊本へ下りる。火口が見られるかは当日の規制次第という前提で組む旅です。</p>
             <a class="read-more" href="posts/aso-kurokawa-onsen-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">埼玉・秩父・長瀞</span>
             <div class="post-meta">2026.11.24 · 日帰り</div>
             <h3><a href="posts/chichibu-nagatoro-daytrip-plan.html">【日帰り】秩父・長瀞 ラインくだりと宝登山の電車旅｜池袋から特急77分</a></h3>
             <p>池袋から特急で77分、そこから秩父鉄道で20分。荒川を和船で下るラインくだりと、ロープウェイで上がる宝登山を一日でまとめる。昼はわらじかつ、帰りは西武秩父でひと風呂。電車だけで完結する、都心からいちばん近い渓谷の旅です。</p>
             <a class="read-more" href="posts/chichibu-nagatoro-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="2n3d">
             <span class="area-tag">新潟・佐渡島（相川・小木・国中）</span>
             <div class="post-meta">2026.11.24 · 2泊3日</div>
             <h3><a href="posts/sado-kinzan-shukunegi-2n3d-plan.html">【2泊3日】新潟・佐渡島 金山と宿根木をレンタカーで回るプラン｜ジェットフォイル67分</a></h3>
             <p>新潟港からジェットフォイルで67分。両津港でレンタカーを借り、西の相川で金山の坑道を歩き、南の小木でたらい舟と宿根木の集落を見る。1日目に相川、2日目に小木と分けて泊まると、島を横断する移動が1日1回で済みます。</p>
             <a class="read-more" href="posts/sado-kinzan-shukunegi-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">鳥取・鳥取砂丘・倉吉・境港・皆生温泉</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/tottori-sakyu-kaike-1n2d-plan.html">【1泊2日】鳥取・砂丘と皆生温泉 砂と妖怪と海の湯をひと続きで回るプラン｜羽田から75分</a></h3>
             <p>羽田から鳥取砂丘コナン空港へ75分。鳥取砂丘の馬の背を歩いて砂の美術館に入り、午後は倉吉の白壁土蔵群へ。夜は皆生温泉で海を見ながら湯に浸かり、2日目は境港の水木しげるロードを歩いて米子空港から帰る。砂と町と海を、移動の少ない順番でつなぐプランです。</p>
             <a class="read-more" href="posts/tottori-sakyu-kaike-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">山形・山寺・尾花沢・蔵王温泉</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/yamagata-yamadera-ginzan-zao-1n2d-plan.html">【1泊2日】山形・山寺と銀山温泉、蔵王 石段とガス灯とロープウェイのプラン｜東京から2時間22分</a></h3>
             <p>東京から新幹線で2時間半。午前は1,015段の石段を登って山寺の五大堂へ、午後は大石田からバスで銀山温泉に入り、ガス灯の町に泊まる。2日目は朝の共同浴場と白銀の滝を回り、山形に戻って蔵王ロープウェイで標高1,661mへ。石段と湯と雲の上を、1泊でつなぐ旅です。</p>
             <a class="read-more" href="posts/yamagata-yamadera-ginzan-zao-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">徳島・鳴門・祖谷</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/tokushima-naruto-iyakei-1n2d-drive-plan.html">【1泊2日】徳島・鳴門の渦潮と祖谷かずら橋 レンタカーで海から秘境へ下るプラン</a></h3>
             <p>海沿いの鳴門で渦潮を見て、大塚国際美術館で半日を使い、そのまま山へ入って祖谷に泊まる。2日目は朝のかずら橋を渡り、大歩危峡から徳島市へ下りて徳島ラーメンで締める。海と秘境を1本の道でつなぐ、車がないと成立しない旅です。</p>
             <a class="read-more" href="posts/tokushima-naruto-iyakei-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">滋賀・彦根・長浜・マキノ・近江八幡</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/hikone-nagahama-makino-1n2d-plan.html">【1泊2日】滋賀・彦根城と長浜、マキノのメタセコイア並木｜琵琶湖の北を城と湖と並木で</a></h3>
             <p>東京から新幹線で米原へ、琵琶湖線で彦根へ下りて国宝の天守に上る。午後は長浜に出て黒壁スクエアのガラスを見て、長浜で1泊。2日目はレンタカーでマキノのメタセコイア並木へ北上し、午後は近江八幡の八幡堀を舟で下る。湖の北側を時計回りに回るプランです。</p>
             <a class="read-more" href="posts/hikone-nagahama-makino-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">福島・会津若松／大内宿／裏磐梯</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/aizu-ouchijuku-goshikinuma-1n2d-plan.html">【1泊2日】福島・会津若松と大内宿 鶴ヶ城・茅葺き宿場・五色沼を鉄道でつなぐプラン｜鶴ヶ城410円</a></h3>
             <p>東京から新幹線と在来線を乗り継いで会津若松へ。1日目は鶴ヶ城を見てから会津鉄道で南へ下り、茅葺きの宿場・大内宿でねぎそばを食べて湯野上温泉に泊まる。2日目は北へ戻って猪苗代から裏磐梯へ入り、五色沼を西から東へ下りながら歩きます。</p>
             <a class="read-more" href="posts/aizu-ouchijuku-goshikinuma-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">富山・宇奈月温泉／雨晴海岸／氷見</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/kurobe-unazuki-amaharashi-himi-1n2d-plan.html">【1泊2日】富山・黒部峡谷トロッコと雨晴海岸・氷見 峡谷と海を1泊でつなぐプラン｜欅平まで片道2,480円</a></h3>
             <p>1日目は北陸新幹線で富山に入り、富山地方鉄道で宇奈月温泉へ。黒部峡谷トロッコ電車で欅平まで往復し、峡谷に沿った温泉で1泊。2日目は富山へ戻って高岡から氷見線に乗り、雨晴海岸で海越しの立山連峰を見て、氷見の番屋街で海鮮を食べて帰ります。</p>
             <a class="read-more" href="posts/kurobe-unazuki-amaharashi-himi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">茨城・大洗／ひたちなか／大子</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/oarai-hitachikaihin-fukuroda-1n2d-plan.html">【1泊2日】茨城・大洗とひたち海浜公園・袋田の滝 海と花と滝を車で回るプラン｜ひたち海浜公園450円</a></h3>
             <p>1日目は特急で水戸へ出て、鹿島臨海鉄道で大洗へ。アクアワールドでサメを見て、磯前神社の神磯の鳥居に寄り、夜はあんこう鍋。2日目は朝いちばんに袋田の滝へ入り、昼前にひたち海浜公園、午後に那珂湊の市場を回って帰ります。</p>
             <a class="read-more" href="posts/oarai-hitachikaihin-fukuroda-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">宮崎・高千穂／青島／日南海岸</span>
             <div class="post-meta">2026.11.24 · 2泊3日</div>
             <h3><a href="posts/takachiho-aoshima-nichinan-2n3d-plan.html">【2泊3日】宮崎・高千穂峡と青島・日南海岸 神話の峡谷とモアイを南下するプラン｜ボート1艇5,100円</a></h3>
             <p>宮崎空港から北の高千穂へ入り、峡谷のボートと夜神楽で1泊。2日目は天岩戸から延岡へ下り、日南線で青島へ移って海岸沿いに1泊。3日目は青島神社、サンメッセ日南のモアイ、鵜戸神宮を回って空港へ戻ります。移動が一方向なので、同じ道を戻りません。</p>
             <a class="read-more" href="posts/takachiho-aoshima-nichinan-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">佐賀・武雄温泉／有田／伊万里／呼子</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/takeo-onsen-arita-imari-1n2d-plan.html">【1泊2日】佐賀・武雄温泉と有田・伊万里 楼門と紅葉と窯元をめぐるプラン｜御船山楽園600円</a></h3>
             <p>博多から特急で1時間、武雄温泉へ。朱塗りの楼門と御船山楽園の紅葉を見て、夜は温泉に浸かる。2日目は有田で磁器の歴史を押さえ、伊万里の大川内山で窯元を歩き、最後に呼子でイカの活き造り。器と湯と海鮮が1泊でつながります。</p>
             <a class="read-more" href="posts/takeo-onsen-arita-imari-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">群馬・草津温泉／伊香保温泉／水沢</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/kusatsu-ikaho-1n2d-plan.html">【1泊2日】群馬・草津温泉と伊香保温泉 湯畑・西の河原・365段の石段街と水沢うどんを下るプラン｜西の河原800円</a></h3>
             <p>1日目は上野から特急で長野原草津口へ入り、バスで草津温泉へ。湯畑を一周し、西の河原公園を歩いて露天風呂に入り、熱乃湯の湯もみショーを見て湯の町に泊まる。2日目は吾妻線で下って渋川から伊香保へ。365段の石段を上って伊香保神社に参り、水沢うどんで締めます。</p>
             <a class="read-more" href="posts/kusatsu-ikaho-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">北海道・網走／知床（ウトロ）／摩周・阿寒</span>
             <div class="post-meta">2026.11.24 · 2泊3日</div>
             <h3><a href="posts/shiretoko-abashiri-akan-2n3d-plan.html">【2泊3日】北海道・道東 知床五湖と網走監獄・摩周湖・阿寒湖 世界遺産とカルデラ湖を南下するプラン｜網走監獄1,500円</a></h3>
             <p>羽田から女満別空港へ入り、網走監獄を見てからウトロへ。2日目は朝の知床五湖と観光船、午後は阿寒湖へ移動して温泉に泊まる。3日目は阿寒湖の遊覧船とアイヌコタン、摩周湖を回って釧路空港から帰ります。同じ道を戻らない、道東の一方向ルートです。</p>
             <a class="read-more" href="posts/shiretoko-abashiri-akan-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">兵庫・城崎温泉／京都・天橋立／伊根</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/kinosaki-amanohashidate-ine-1n2d-plan.html">【1泊2日】城崎温泉と天橋立・伊根の舟屋 外湯めぐりと日本三景を海沿いに結ぶプラン｜外湯1日券1,500円</a></h3>
             <p>1日目は京都から天橋立へ入り、ビューランドで股のぞき、伊根へ回って舟屋を海から見て、夕方に城崎温泉へ。浴衣と下駄で外湯を3か所はしごして1泊。2日目は朝の外湯と温泉街を歩き、城崎ロープウェイで山から日本海を見てから帰ります。</p>
             <a class="read-more" href="posts/kinosaki-amanohashidate-ine-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">熊本・天草（五和／崎津／下島）</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/amakusa-goshima-sakitsu-1n2d-drive-plan.html">【1泊2日】熊本・天草諸島 天草五橋と崎津集落・イルカウォッチング 世界遺産の漁村をドライブするプラン｜イルカ3,000円</a></h3>
             <p>熊本から天草五橋を渡って島へ入り、まず五和の海で野生のイルカを見る。午後は世界遺産・崎津集落の漁村を歩き、夕方に西海岸の温泉宿へ。2日目は大江天主堂と妙見浦の奇岩を回り、海鮮丼で締めて熊本へ戻ります。橋と海と教会の1泊2日です。</p>
             <a class="read-more" href="posts/amakusa-goshima-sakitsu-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">和歌山・南紀白浜／白浜温泉</span>
             <div class="post-meta">2026.11.24 · 1泊2日</div>
             <h3><a href="posts/shirahama-adventure-world-1n2d-plan.html">【1泊2日】和歌山・南紀白浜 白良浜・千畳敷・アドベンチャーワールドととれとれ市場 海沿いを特急で回るプラン｜入園5,300円</a></h3>
             <p>1日目は新大阪から特急くろしおで白浜へ。白良浜を歩き、三段壁と千畳敷の岩場を見て、夕方は円月島の夕日。夜は白浜温泉に泊まる。2日目は開園と同時にアドベンチャーワールドへ入り、午後にとれとれ市場で海鮮と土産を買って帰ります。</p>
             <a class="read-more" href="posts/shirahama-adventure-world-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">山梨・河口湖／忍野八海／新倉山浅間公園</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/kawaguchiko-fuji-oshino-1n2d-plan.html">【1泊2日】河口湖・忍野八海・新倉山浅間公園 逆さ富士と398段の絶景を朝でずらすプラン｜ロープウェイ往復1,200円</a></h3>
             <p>1日目はバスタ新宿から高速バスで河口湖へ。ほうとうの昼食、富士山パノラマロープウェイ、大石公園と湖畔を回って河口湖泊。2日目は朝6時台に湖面の逆さ富士を見てから、富士急行線で下吉田へ移り、398段の階段を上って新倉山の展望デッキへ。午後に忍野八海を歩いて帰ります。</p>
             <a class="read-more" href="posts/kawaguchiko-fuji-oshino-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">静岡・修善寺／西伊豆堂ヶ島／下田温泉</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/izu-shuzenji-shimoda-1n2d-drive-plan.html">【1泊2日】伊豆・修善寺と堂ヶ島・下田温泉 海と竹林を巡るドライブプラン｜洞くつ遊覧船1,500円</a></h3>
             <p>1日目は三島から伊豆箱根鉄道で修善寺へ入り、修禅寺・独鈷の湯・竹林の小径を歩いてから、レンタカーで西伊豆の堂ヶ島へ。天窓洞の洞くつ遊覧船に乗り、下田温泉で1泊。2日目は寝姿山から下田港を見下ろし、海沿いを走って伊豆急下田駅から帰ります。</p>
             <a class="read-more" href="posts/izu-shuzenji-shimoda-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">新潟・越後湯沢／清津峡／南魚沼</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/echigoyuzawa-kiyotsukyo-1n2d-plan.html">【1泊2日】越後湯沢・清津峡・魚沼 新幹線とレンタカーで渓谷と地酒を巡るプラン｜入坑料1,000円</a></h3>
             <p>1日目は東京から上越新幹線で越後湯沢へ。レンタカーで清津峡の渓谷トンネルを歩き、午後に魚沼の里で八海山の雪室を見学して、越後湯沢温泉に泊まる。2日目は駅構内のぽんしゅ館で新潟の地酒を利き酒し、湯沢の町を歩いて新幹線で帰ります。</p>
             <a class="read-more" href="posts/echigoyuzawa-kiyotsukyo-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">千葉・鋸山／館山／鴨川</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/chiba-boso-nokogiriyama-tateyama-1n2d-drive-plan.html">【1泊2日】房総・鋸山と館山・鴨川 東京湾フェリーで入る絶景ドライブプラン｜地獄のぞきと海の幸</a></h3>
             <p>1日目は横須賀から東京湾フェリーで金谷へ渡り、鋸山のロープウェーと日本寺を歩いて地獄のぞきへ。館山に泊まります。2日目は洲崎神社と洲崎灯台から房総フラワーラインを南下し、鴨川シーワールドを見て、アクアラインで東京へ戻ります。</p>
             <a class="read-more" href="posts/chiba-boso-nokogiriyama-tateyama-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">大阪・新世界／なんば／箕面</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/osaka-kuidaore-minoh-1n2d-plan.html">【1泊2日】大阪・食い倒れと通天閣・箕面の滝 グルメと自然を詰め込むプラン｜串カツと滝道2.7km</a></h3>
             <p>1日目は新大阪からなんばへ入り、通天閣の展望台と新世界の串カツ、道頓堀の夜を楽しむ。2日目は朝に大阪城天守閣、午後は阪急で箕面へ移動して滝道を歩き、箕面の滝で折り返して東京へ戻ります。</p>
             <a class="read-more" href="posts/osaka-kuidaore-minoh-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">沖縄・石垣島／竹富島／川平湾</span>
             <div class="post-meta">2026.11.25 · 2泊3日</div>
             <h3><a href="posts/ishigaki-taketomi-2n3d-plan.html">【2泊3日】石垣島・竹富島・川平湾 3つの海と星空を味わう離島プラン｜竹富の高速船は往復1,700円</a></h3>
             <p>1日目は羽田から石垣へ入り、そのまま離島ターミナルから竹富島へ。水牛車とコンドイビーチで午後を使い、夜は石垣市街に泊まります。2日目はレンタカーで川平湾と米原ビーチへ。3日目は東海岸の玉取崎と平久保崎を回って空港へ向かいます。</p>
             <a class="read-more" href="posts/ishigaki-taketomi-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">山梨・昇仙峡／勝沼／ほったらかし温泉</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/shosenkyo-katsunuma-hottarakashi-1n2d-plan.html">【1泊2日】昇仙峡・勝沼ワイナリー・ほったらかし温泉 渓谷と朝風呂と甲州ワインのプラン｜ロープウェイ往復1,500円</a></h3>
             <p>1日目は新宿から特急で甲府へ入り、バスで昇仙峡へ。仙娥滝から石門まで渓谷を歩き、ロープウェイでパノラマ台に上がって甲府泊。2日目は夜明け前にタクシーでほったらかし温泉へ行き、朝日と富士見露天を堪能してから勝沼へ移動。ワイナリー2軒を回って夕方に帰ります。</p>
             <a class="read-more" href="posts/shosenkyo-katsunuma-hottarakashi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">岩手・平泉／厳美渓／花巻温泉</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/hiraizumi-hanamaki-onsen-1n2d-plan.html">【1泊2日】平泉・厳美渓・花巻温泉 世界遺産と空飛ぶだんご、わんこそばのプラン｜中尊寺拝観1,000円</a></h3>
             <p>1日目は東京から一ノ関へ入り、東北本線で平泉へ。レンタサイクルで中尊寺の金色堂と毛越寺を回り、午後に厳美渓で空飛ぶだんごを体験してから花巻温泉へ移動します。2日目は朝風呂のあと花巻へ下り、わんこそばで締めて新幹線で帰ります。</p>
             <a class="read-more" href="posts/hiraizumi-hanamaki-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">山口・下関／角島大橋／元乃隅神社</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/shimonoseki-tsunoshima-motonosumi-1n2d-drive-plan.html">【1泊2日】下関・角島大橋・元乃隅神社 日本海の絶景を走るドライブプラン｜橋は通行無料、灯台参観300円</a></h3>
             <p>1日目は新下関でレンタカーを借り、日本海側を北上して角島大橋と角島灯台へ。夕方に元乃隅神社を参拝して下関市街に戻り、ふぐ料理で1泊。2日目は朝から唐戸市場で寿司を食べ、赤間神宮と壇ノ浦を歩いてから新幹線で帰ります。</p>
             <a class="read-more" href="posts/shimonoseki-tsunoshima-motonosumi-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">長崎・佐世保／九十九島／平戸</span>
             <div class="post-meta">2026.11.25 · 1泊2日</div>
             <h3><a href="posts/sasebo-kujukushima-hirado-1n2d-plan.html">【1泊2日】佐世保・九十九島・平戸 島の海と異国情緒を1泊でつなぐプラン｜遊覧船2,200円、平戸城520円</a></h3>
             <p>1日目は羽田から長崎へ入り、バスで佐世保へ。九十九島の遊覧船と海きららを回り、夕方は展海峰から島影を見下ろして佐世保泊。2日目は西肥バスで平戸へ渡り、平戸城、ザビエル記念教会、オランダ商館を歩いて、夕方の便で帰ります。</p>
             <a class="read-more" href="posts/sasebo-kujukushima-hirado-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">埼玉・川越（小江戸）</span>
             <div class="post-meta">2026.11.26 · 日帰り</div>
             <h3><a href="posts/kawagoe-hikawa-retro-daytrip-plan.html">【日帰り】川越・蔵造りの町並みと川越氷川神社 小江戸レトロ街歩きモデルコース｜池袋から急行30分・490円</a></h3>
             <p>池袋から急行30分で小江戸へ。午前中に氷川神社と喜多院を回り、昼は蔵造りの町並みで芋料理、午後に菓子屋横丁と時の鐘を歩きます。バスは1日フリー乗車券600円が便利です。</p>
             <a class="read-more" href="posts/kawagoe-hikawa-retro-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">栃木・那須高原／茶臼岳／那須湯本温泉</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/nasu-highland-onsen-1n2d-drive-plan.html">【1泊2日】那須高原・茶臼岳ロープウェイ・那須湯本温泉 絶景と硫黄の湯のドライブプラン｜ロープウェイ往復2,000円</a></h3>
             <p>1日目は新幹線で那須塩原へ入り、レンタカーで那須ロープウェイへ。茶臼岳を歩いてから那須湯本温泉に下り、鹿の湯と殺生石を回って湯本泊。2日目は南ヶ丘牧場と高原の店を巡り、夕方の新幹線で帰ります。</p>
             <a class="read-more" href="posts/nasu-highland-onsen-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">愛知・渥美半島／伊良湖岬／蒲郡竹島</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/atsumi-irago-gamagori-1n2d-drive-plan.html">【1泊2日】渥美半島・恋路ヶ浜・伊良湖岬・蒲郡竹島 海沿いドライブと三河湾の宿プラン｜伊良湖岬灯台は無料</a></h3>
             <p>1日目は名古屋から豊橋へ入り、レンタカーで渥美半島を南下。恋路ヶ浜を歩いて伊良湖岬灯台まで行き、夕日を見て伊良湖温泉泊。2日目は蒲郡へ移り、竹島橋を渡って八百富神社へ。竹島水族館を見てから名古屋へ戻ります。</p>
             <a class="read-more" href="posts/atsumi-irago-gamagori-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">兵庫・淡路島／鳴門海峡／明石</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/awajishima-akashi-1n2d-drive-plan.html">【1泊2日】淡路島・うずしおクルーズ・明石海峡公園・明石魚の棚 渦潮と明石焼のドライブプラン｜クルーズ大人3,000円</a></h3>
             <p>1日目は大阪から明石海峡大橋を渡り、国営明石海峡公園と淡路夢舞台を歩いて洲本へ。夕方に洲本温泉の宿へ入ります。2日目は朝のうずしおクルーズで鳴門海峡へ。明石へ戻って魚の棚で明石焼を食べ、夕方に帰ります。</p>
             <a class="read-more" href="posts/awajishima-akashi-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">北海道・洞爺湖／登別温泉／白老ウポポイ</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/noboribetsu-toya-1n2d-plan.html">【1泊2日】洞爺湖・登別地獄谷・ウポポイ 温泉とアイヌ文化を巡る道南プラン｜ウポポイ大人1,200円</a></h3>
             <p>1日目は新千歳空港からJRとバスを乗り継いで洞爺湖温泉へ。午後に遊覧船で中島を巡り、湖畔の宿に泊まります。2日目は朝に洞爺湖を出て登別温泉へ。地獄谷を歩いてから白老へ移り、ウポポイでアイヌ文化に触れて空港へ戻ります。</p>
             <a class="read-more" href="posts/noboribetsu-toya-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">岐阜・下呂温泉／中山道・馬籠宿／妻籠宿</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/gero-onsen-magome-tsumago-1n2d-plan.html">【1泊2日】下呂温泉と中山道・馬籠宿〜妻籠宿 名湯とレトロ宿場を歩くプラン｜馬籠〜妻籠は9km・約3時間</a></h3>
             <p>1日目は名古屋から特急ひだで下呂へ入り、合掌村と温泉博物館、川沿いの噴泉池を回って温泉街に泊まります。2日目は中津川へ抜けてバスで馬籠宿へ。石畳の宿場を歩いてから中山道を妻籠まで9km、最後は南木曽から名古屋へ戻ります。</p>
             <a class="read-more" href="posts/gero-onsen-magome-tsumago-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">三重・鳥羽／志摩・英虞湾</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/toba-shima-agowan-1n2d-plan.html">【1泊2日】鳥羽水族館・ミキモト真珠島・横山展望台 海の絶景と海鮮のプラン｜近鉄名古屋から1時間30分</a></h3>
             <p>1日目は近鉄特急で鳥羽へ。鳥羽水族館でジュゴンとラッコを見て、ミキモト真珠島で海女の実演を。夕方は鳥羽の宿で海の幸。2日目は鵜方へ移り、横山展望台から英虞湾の島々を眺めて、賢島から特急で帰ります。</p>
             <a class="read-more" href="posts/toba-shima-agowan-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">静岡・浜松／浜名湖／舘山寺温泉</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/hamamatsu-hamanako-kanzanji-1n2d-drive-plan.html">【1泊2日】浜松・浜名湖・舘山寺温泉 うなぎと湖上ロープウェイのプラン｜浜松駅からバス50分・700円</a></h3>
             <p>1日目は新幹線で浜松へ入り、駅前でうなぎの昼食。バスかレンタカーで舘山寺温泉へ移り、湖上ロープウェイとオルゴールミュージアムを回って湖畔の宿へ。2日目は朝の遊覧船と動物園、フラワーパークを経て、浜松駅で餃子を食べて帰ります。</p>
             <a class="read-more" href="posts/hamamatsu-hamanako-kanzanji-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">東京・奥多摩／御岳山</span>
             <div class="post-meta">2026.11.26 · 日帰り</div>
             <h3><a href="posts/okutama-mitakesan-daytrip-plan.html">【日帰り】奥多摩・御岳山 ケーブルカーで登る渓谷ハイキングと温泉プラン｜ロックガーデン周回3時間30分</a></h3>
             <p>新宿から青梅線で御嶽駅へ。バスとケーブルカーを乗り継いで御岳山へ上がり、武蔵御嶽神社に参拝。長尾平から七代の滝、天狗岩、ロックガーデン、綾広の滝を周回して、夕方に下山。奥多摩温泉で汗を流して帰ります。</p>
             <a class="read-more" href="posts/okutama-mitakesan-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・諏訪／霧ヶ峰・ビーナスライン／上諏訪温泉</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/suwa-taisha-venusline-1n2d-plan.html">【1泊2日】諏訪大社四社めぐりと霧ヶ峰・ビーナスライン 湖と高原のプラン｜冬期通行止めは11月18日〜4月20日</a></h3>
             <p>1日目は特急あずさで上諏訪へ。レンタカーで諏訪大社の四社を順に参拝し、上諏訪温泉の宿へ。2日目は霧ヶ峰とビーナスラインを走り、八島湿原で高原の景色を味わってから、片倉館の千人風呂と高島城を回って帰ります。</p>
             <a class="read-more" href="posts/suwa-taisha-venusline-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・善光寺／戸隠／小布施</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/nagano-zenkoji-togakushi-obuse-1n2d-plan.html">【1泊2日】善光寺と戸隠・小布施 門前町の参拝と蕎麦、栗の町をめぐるプラン｜東京から新幹線1時間45分</a></h3>
             <p>1日目は善光寺の本堂と山門を朝のうちに回り、長野電鉄で小布施へ。北斎館と栗菓子を楽しんで長野泊。2日目はバスで戸隠に上がり、中社と奥社参道を歩いて、戸隠そばで締めます。</p>
             <a class="read-more" href="posts/nagano-zenkoji-togakushi-obuse-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">青森・弘前／五所川原／津軽半島</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/tsugaru-hirosaki-goshogawara-tappi-1n2d-drive-plan.html">【1泊2日】弘前と津軽半島 城下町と立佞武多、龍飛崎を車でめぐるプラン｜新青森から弘前37分</a></h3>
             <p>1日目は弘前の城下町を歩いてから五所川原へ。立佞武多の館で高さ20m超の灯籠を見て、津軽半島の西海岸沿いに泊まります。2日目は津軽鉄道で金木へ寄り、車で龍飛崎まで走って日本海を眺めます。</p>
             <a class="read-more" href="posts/tsugaru-hirosaki-goshogawara-tappi-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">島根・石見銀山／大森／温泉津温泉</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/iwamiginzan-yunotsu-onsen-1n2d-plan.html">【1泊2日】石見銀山と温泉津温泉 銀の坑道と港町の湯をめぐるプラン｜羽田から1時間35分</a></h3>
             <p>1日目は羽田から萩・石見へ飛び、益田から山陰線で大田市へ。バスで大森に入って町並みと世界遺産センターを見て、温泉津温泉に泊まります。2日目は朝の龍源寺間歩から、薬師湯でひと風呂浴びて帰ります。</p>
             <a class="read-more" href="posts/iwamiginzan-yunotsu-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">秋田・男鹿半島／秋田市</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/oga-namahage-akita-1n2d-plan.html">【1泊2日】男鹿半島と秋田 なまはげと入道崎、きりたんぽのプラン｜東京からこまち3時間50分</a></h3>
             <p>1日目は秋田から男鹿線で半島へ入り、なまはげ館と真山伝承館で実演を見て、入道崎の夕日まで。男鹿温泉に泊まります。2日目は寒風山とゴジラ岩を回り、秋田市で千秋公園ときりたんぽを楽しみます。</p>
             <a class="read-more" href="posts/oga-namahage-akita-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">北海道・旭川／層雲峡／旭岳</span>
             <div class="post-meta">2026.11.26 · 2泊3日</div>
             <h3><a href="posts/asahikawa-sounkyo-asahidake-2n3d-plan.html">【2泊3日】旭川と層雲峡・旭岳 動物園と大雪山の稜線をめぐるプラン｜旭川空港から駅35分</a></h3>
             <p>1日目は旭川入りして旭山動物園へ。2日目はバスで層雲峡に移動し、銀河・流星の滝と双瀑台、層雲峡温泉に泊まります。3日目は旭岳に上がり、ロープウェイで姿見へ。旭岳温泉に寄ってから空港へ向かいます。</p>
             <a class="read-more" href="posts/asahikawa-sounkyo-asahidake-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">広島・尾道／しまなみ海道</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/onomichi-shimanami-cycling-1n2d-plan.html">【1泊2日】尾道としまなみ海道 坂の町と70kmの海の道を自転車で渡るプラン｜東京から新幹線3時間50分</a></h3>
             <p>1日目は尾道の坂と商店街を歩いてから、渡船で向島へ。因島・生口島を走って瀬戸田泊。2日目は多々羅大橋から大三島、伯方島、大島を抜けて、来島海峡大橋を渡り今治へ抜けます。</p>
             <a class="read-more" href="posts/onomichi-shimanami-cycling-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">佐賀・吉野ヶ里／嬉野温泉</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/ureshino-yoshinogari-takeo-1n2d-plan.html">【1泊2日】吉野ヶ里遺跡と嬉野温泉 弥生の環濠集落と日本三大美肌の湯をめぐるプラン｜博多から特急で1時間</a></h3>
             <p>1日目は博多から吉野ヶ里公園へ。環濠集落と甕棺墓列を歩いてから、武雄温泉の楼門を見て、西九州新幹線で嬉野温泉へ。2日目は朝風呂と嬉野茶、温泉湯どうふで締めます。</p>
             <a class="read-more" href="posts/ureshino-yoshinogari-takeo-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">鹿児島・屋久島</span>
             <div class="post-meta">2026.11.26 · 2泊3日</div>
             <h3><a href="posts/yakushima-jomonsugi-2n3d-plan.html">【2泊3日】屋久島 縄文杉と苔むす森、島の滝と海中温泉をめぐるプラン｜羽田から空路2時間30分</a></h3>
             <p>1日目は空路で屋久島へ入り、白谷雲水峡の苔むす森と太鼓岩。2日目は朝5時台の登山バスで荒川登山口へ入り、縄文杉を往復。3日目は大川の滝と平内海中温泉を回って帰ります。</p>
             <a class="read-more" href="posts/yakushima-jomonsugi-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">群馬・尾瀬／尾瀬ヶ原</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/oze-mizubasho-1n2d-plan.html">【1泊2日】尾瀬 尾瀬ヶ原と尾瀬沼を山小屋泊で縦走するプラン｜水芭蕉の6月から草紅葉の10月まで</a></h3>
             <p>1日目は鳩待峠から山の鼻、竜宮を経て見晴の山小屋へ。2日目は東電小屋から尾瀬沼へ上がり、沼を1周して沼尻から大清水へ下ります。2日間で約20kmの木道歩きです。</p>
             <a class="read-more" href="posts/oze-mizubasho-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">高知・四万十／足摺</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/shimanto-ashizuri-1n2d-drive-plan.html">【1泊2日】四万十川と足摺岬 沈下橋と青い海を車で追うプラン｜高知空港から2時間</a></h3>
             <p>1日目は高知空港から中村へ入り、佐田沈下橋を見てから四万十川をカヌーで下り、足摺岬泊。2日目は朝の灯台と金剛福寺、竜串のグラスボートと見残し海岸、土佐清水のかつおで締めます。</p>
             <a class="read-more" href="posts/shimanto-ashizuri-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">東京・柴又／谷中／浅草</span>
             <div class="post-meta">2026.11.26 · 日帰り</div>
             <h3><a href="posts/tokyo-shibamata-yanaka-asakusa-daytrip-plan.html">【日帰り】柴又・谷中・浅草 昭和の東京を一日でたどる下町散歩プラン｜電車代1,100円台</a></h3>
             <p>朝は柴又の参道から。帝釈天の彫刻を見て、山本亭の庭でお抹茶、矢切の渡しで江戸川を渡ります。午後は谷中銀座を抜けて上野へ、夕方から浅草寺と仲見世。1日の電車代は1,100円台で収まります。</p>
             <a class="read-more" href="posts/tokyo-shibamata-yanaka-asakusa-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">福井・敦賀／三方五湖／小浜</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/wakasa-obama-mikatagoko-1n2d-plan.html">【1泊2日】敦賀から若狭路へ 三方五湖の絶景と小浜の町を車でゆく、海と鯖の静かな旅｜東京から敦賀3時間6分</a></h3>
             <p>敦賀でレンタカーを借り、気比神宮とソースカツ丼から若狭路へ。三方五湖のレインボーラインで五つの湖を見下ろし、美浜で1泊。2日目は小浜西組の町並みと国宝の明通寺を歩き、小浜線で敦賀へ戻ります。</p>
             <a class="read-more" href="posts/wakasa-obama-mikatagoko-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">兵庫・姫路／書写山／赤穂</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/himeji-shosha-ako-1n2d-plan.html">【1泊2日】姫路城と書写山、赤穂の城下町 白い天守と山の寺をたどるプラン｜東京から2時間57分</a></h3>
             <p>1日目は姫路城の天守に上り、好古園の庭を回ってから書写山へ。ロープウェイで上がり、杉木立の参道を歩いて摩尼殿へ。2日目は赤穂線で西へ向かい、赤穂城跡と大石神社を歩いて忠臣蔵の町をたどります。</p>
             <a class="read-more" href="posts/himeji-shosha-ako-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">岩手・宮古／浄土ヶ浜／三陸鉄道／遠野</span>
             <div class="post-meta">2026.11.26 · 1泊2日</div>
             <h3><a href="posts/miyako-jodogahama-sanriku-1n2d-plan.html">【1泊2日】宮古・浄土ヶ浜と三陸鉄道 リアス線で海を渡り、遠野で民話に触れるプラン｜東京から盛岡2時間12分＋バス2時間</a></h3>
             <p>1日目は盛岡からバスで宮古へ。白い岩と青い海の浄土ヶ浜を歩き、小さな船で洞窟へ。2日目は三陸鉄道リアス線で南下し、釜石から釜石線に乗り換えて遠野へ。カッパ淵と伝承園を見て、新花巻から新幹線で帰ります。</p>
             <a class="read-more" href="posts/miyako-jodogahama-sanriku-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">沖縄・宮古島／伊良部島／来間島／池間島</span>
             <div class="post-meta">2026.11.26 · 2泊3日</div>
             <h3><a href="posts/miyakojima-irabu-shimajima-2n3d-plan.html">【2泊3日】宮古島と伊良部島 3本の橋を渡って島の端まで行く、海のドライブプラン｜羽田から直行3時間30分</a></h3>
             <p>1日目は平良で宮古そばを食べてから前浜ビーチと来間島へ。2日目は伊良部大橋を渡って伊良部島と下地島、午後は池間大橋を渡って池間島、最後に砂山ビーチ。3日目は東平安名崎まで走って、海を見てから空港へ戻ります。</p>
             <a class="read-more" href="posts/miyakojima-irabu-shimajima-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">富山・立山／室堂／黒部ダム</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/tateyama-kurobe-alpen-route-1n2d-plan.html">【1泊2日】立山黒部アルペンルート 室堂に泊まり黒部ダムへ抜ける、標高2,450mの旅｜東京から富山2時間7分</a></h3>
             <p>初日は富山から地鉄で立山へ入り、ケーブルカーと高原バスで室堂へ。みくりが池を歩いて山の宿に泊まります。2日目は大観峰・黒部平・黒部湖を乗り継ぎ、黒部ダムを見て扇沢へ抜ける「抜けルート」。乗り物そのものが観光になります。</p>
             <a class="read-more" href="posts/tateyama-kurobe-alpen-route-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・上田／別所温泉／塩田平</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/ueda-bessho-onsen-1n2d-plan.html">【1泊2日】上田と別所温泉 真田の城下町から「信州の鎌倉」へ、ローカル線で行く湯の町｜東京から上田1時間22分</a></h3>
             <p>午前は上田城と柳町の白壁を歩き、午後は別所線で終点の別所温泉へ。国宝の八角三重塔と北向観音をたどり、300円の外湯をはしごします。2日目は朝湯のあと塩田平の田園と古刹をめぐり、上田から新幹線で帰ります。</p>
             <a class="read-more" href="posts/ueda-bessho-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">香川・小豆島／土庄／寒霞渓</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/shodoshima-angelroad-kankakei-1n2d-plan.html">【1泊2日】小豆島 エンジェルロードと寒霞渓、醤油蔵をめぐる島の一日半｜高松からフェリー60分700円</a></h3>
             <p>高松からフェリーで1時間、着いたらまずエンジェルロード。干潮の時間に合わせて砂の道を渡り、午後はオリーブ公園へ。2日目は寒霞渓のロープウェイ、醤油蔵、二十四の瞳映画村を島のバスでつないで、夕方の便で帰ります。</p>
             <a class="read-more" href="posts/shodoshima-angelroad-kankakei-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">山形・鶴岡／羽黒山／湯野浜／酒田</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/tsuruoka-haguro-yunohama-1n2d-plan.html">【1泊2日】鶴岡と羽黒山・湯野浜 2,446段の石段を登り、クラゲと夕陽の海へ｜東京から鶴岡約4時間</a></h3>
             <p>初日は羽黒山の杉並木を抜けて2,446段の石段を登り、国宝の五重塔と三神合祭殿へ。夕方に湯野浜温泉へ下りて、日本海に沈む夕陽を見ます。2日目はクラゲで有名な加茂水族館、午後は酒田の山居倉庫を歩いて帰ります。</p>
             <a class="read-more" href="posts/tsuruoka-haguro-yunohama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">神奈川・三崎／城ヶ島</span>
             <div class="post-meta">2026.11.27 · 日帰り</div>
             <h3><a href="posts/misaki-jogashima-daytrip-plan.html">【日帰り】三崎と城ヶ島 まぐろと海蝕洞をめぐる半島の一日｜品川から70分740円＋バス470円</a></h3>
             <p>朝は城ヶ島へ渡り、灯台と馬の背洞門、ウミウ展望台を歩きます。昼は三崎港に戻ってまぐろ。午後はうらりマルシェと下町商店街、海南神社をたどり、夕方に品川へ戻ります。電車とバスだけで完結する日帰りです。</p>
             <a class="read-more" href="posts/misaki-jogashima-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">神奈川・横浜／中華街／みなとみらい</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/yokohama-chinatown-minatomirai-1n2d-plan.html">【1泊2日】横浜・中華街とみなとみらい 港を北から南へ歩く、冬の定番コース｜東京から44分・620円</a></h3>
             <p>初日は桜木町から港の北側を歩き、エアキャビン、カップヌードルミュージアム、赤レンガ、中華街へ。夜は大さん橋の屋上から港を見ます。2日目は南へ下って八景島の水族館。電車とバスだけで、東京から1泊の港旅が完結します。</p>
             <a class="read-more" href="posts/yokohama-chinatown-minatomirai-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">群馬・水上温泉／谷川岳／諏訪峡</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/minakami-onsen-tanigawadake-1n2d-plan.html">【1泊2日】水上温泉と谷川岳 ロープウェイで天神平へ、諏訪峡と土合駅を歩く冬の湯治旅｜東京から新幹線1時間</a></h3>
             <p>初日は新幹線で上毛高原へ入り、バスで水上温泉へ。諏訪峡を歩き、午後に土合駅の462段と谷川岳ロープウェイで天神平へ上がります。2日目は朝風呂と温泉街の散策。山と渓谷と湯を、1泊で詰め込まない程度に詰めます。</p>
             <a class="read-more" href="posts/minakami-onsen-tanigawadake-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">静岡・富士宮／白糸の滝／朝霧高原</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/fujinomiya-shiraito-asagiri-1n2d-plan.html">【1泊2日】富士宮・白糸の滝と朝霧高原 富士山の湧水をたどる、バスだけで行ける富士山麓</a></h3>
             <p>初日は新幹線で三島へ入り、身延線で富士宮へ。白糸の滝を見て、バスで田貫湖の宿へ向かいます。2日目は朝の逆さ富士から朝霧高原の牧場、午後に富士宮市街へ戻って浅間大社とやきそば。富士山の水をたどる1泊です。</p>
             <a class="read-more" href="posts/fujinomiya-shiraito-asagiri-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">福岡・柳川／太宰府</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/yanagawa-dazaifu-1n2d-plan.html">【1泊2日】柳川と太宰府 こたつ舟で掘割を下り、梅ヶ枝餅を食べる冬の福岡</a></h3>
             <p>初日は天神から西鉄で柳川へ。どんこ舟で掘割を1時間下り、下船してうなぎのせいろ蒸し。夜は柳川の宿で静かに過ごします。2日目は太宰府へ移動し、参道の梅ヶ枝餅と天満宮、九州国立博物館。福岡市内から電車だけで回れる1泊です。</p>
             <a class="read-more" href="posts/yanagawa-dazaifu-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">山梨・甲府／石和温泉</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/kofu-isawa-onsen-1n2d-plan.html">【1泊2日】甲府と石和温泉 武田神社にほうとう、盆地の湯に浸かる冬の山梨｜新宿から1時間25分</a></h3>
             <p>初日は新宿からあずさで甲府へ。武田神社に参拝し、昼はほうとう、午後は舞鶴城公園と甲州夢小路を歩いて石和温泉へ移動します。2日目は朝風呂のあと、ワイナリーか県立美術館。盆地の湯で体を温める1泊です。</p>
             <a class="read-more" href="posts/kofu-isawa-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">栃木・足利／佐野</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/ashikaga-sano-illumination-1n2d-plan.html">【1泊2日】足利学校と光の花の庭、佐野ラーメンで締める冬の北関東｜浅草から特急1時間14分</a></h3>
             <p>午前は足利学校と鑁阿寺、夕方は光の花の庭。15時半の開場と同時に入ると、点灯前の明るいうちに園内の形を覚えられます。2日目は両毛線で2駅、佐野ラーメンとアウトレットで締める1泊2日です。</p>
             <a class="read-more" href="posts/ashikaga-sano-illumination-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">千葉・佐原／香取／成田</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/sawara-katori-narita-1n2d-plan.html">【1泊2日】佐原の水郷と成田山 舟から見る小江戸、川と門前町を歩く｜東京から1時間50分</a></h3>
             <p>午前の舟で小野川から町並みを見上げ、伊能忠敬の旧宅と記念館へ。午後は香取神宮、夕方に成田へ移って門前町で1泊。2日目は朝9時台に成田山を参拝し、表参道のうなぎで締めます。</p>
             <a class="read-more" href="posts/sawara-katori-narita-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">長崎・島原／雲仙</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/shimabara-unzen-onsen-jigoku-1n2d-plan.html">【1泊2日】島原と雲仙 地獄を歩き、鯉の泳ぐ湧水の町へ｜博多からバス1本3時間20分の火山旅</a></h3>
             <p>初日は博多からバスで島原へ。島原城、武家屋敷、鯉の泳ぐまちを歩いてから、夕方にバスで雲仙へ上がります。2日目は始発のロープウェイで妙見岳へ上がり、雲仙地獄を1周して長崎へ抜けます。</p>
             <a class="read-more" href="posts/shimabara-unzen-onsen-jigoku-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">香川・琴平／丸亀</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/kotohira-marugame-konpira-1n2d-plan.html">【1泊2日】こんぴらさん785段と丸亀の現存天守 讃岐うどんとうちわの港を歩く｜岡山から特急55分</a></h3>
             <p>初日は岡山から特急で琴平へ入り、785段を登り切ってから琴平温泉に泊まります。2日目はJRで丸亀へ移り、現存天守とうちわの港ミュージアム、骨付鳥で締める。四国を1泊で濃く歩くプランです。</p>
             <a class="read-more" href="posts/kotohira-marugame-konpira-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">奈良・吉野／天川・洞川温泉</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/yoshino-tenkawa-dorogawa-1n2d-plan.html">【1泊2日】吉野山と洞川温泉 蔵王堂から鍾乳洞へ、山のバスを乗り継ぐ奈良南部</a></h3>
             <p>初日は近鉄で吉野へ入り、ロープウェイで山上へ。蔵王堂と上千本の展望を歩いて吉野に1泊。2日目は下市口へ下り、奈良交通バスで洞川温泉へ。鍾乳洞と温泉宿の湯で、山の1泊2日を締めます。</p>
             <a class="read-more" href="posts/yoshino-tenkawa-dorogawa-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="daytrip">
             <span class="area-tag">群馬・富岡／磯部</span>
             <div class="post-meta">2026.11.27 · 日帰り</div>
             <h3><a href="posts/tomioka-silk-mill-iso-onsen-daytrip-plan.html">【日帰り】富岡製糸場と磯部温泉 世界遺産の繰糸場と、日本最古の温泉マークの町｜東京から2時間</a></h3>
             <p>午前に世界遺産の繰糸場、午後に町歩きと温泉。高崎から上信電鉄で40分、乗り換えは1回だけです。工場の建物は屋根つきの通り抜けが中心で、雨の日でも見学が崩れません。</p>
             <a class="read-more" href="posts/tomioka-silk-mill-iso-onsen-daytrip-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">徳島・大歩危／祖谷</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/oboke-iya-kazurabashi-1n2d-plan.html">【1泊2日】大歩危峡の遊覧船と祖谷のかずら橋、崖下の祖谷温泉｜羽田から飛んで吉野川を上る</a></h3>
             <p>船で渓谷の底から岩壁を見上げ、翌朝はかずら橋を渡って崖の下の露天風呂へ。電車と路線バスだけで行けますが、バスは1日数本。帰りの便を先に決めるのがこの旅の肝です。</p>
             <a class="read-more" href="posts/oboke-iya-kazurabashi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">岐阜・郡上八幡</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/gujo-hachiman-water-town-1n2d-plan.html">【1泊2日】郡上八幡の水と町屋、食品サンプルづくり｜名古屋から高速バス1時間35分</a></h3>
             <p>町の中心を流れる吉田川と、路地を走る用水。宗祇水から職人の町へ歩き、2日目は食品サンプルを作って帰ります。バスを降りた場所がそのまま観光の入口です。</p>
             <a class="read-more" href="posts/gujo-hachiman-water-town-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">新潟・村上／瀬波</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/murakami-senami-salmon-town-1n2d-plan.html">【1泊2日】鮭の町・村上の町屋と瀬波温泉、日本海に沈む夕日｜東京から3時間半</a></h3>
             <p>天井から千匹の鮭が吊り下がる町屋、武家屋敷の残る通り、そして海に沈む夕日。日本海側の城下町を、新幹線と特急とバスだけで歩く1泊2日です。</p>
             <a class="read-more" href="posts/murakami-senami-salmon-town-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">広島・呉／江田島</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/kure-etajima-port-town-1n2d-plan.html">【1泊2日】呉の大和ミュージアムと潜水艦、江田島の旧海軍兵学校｜広島から電車34分</a></h3>
@@ -2926,350 +2972,350 @@
             <a class="read-more" href="posts/kure-etajima-port-town-1n2d-plan.html">記事を読む →</a>
           </article>
 
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">愛媛・宇和島／佐田岬</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/uwajima-sadamisaki-1n2d-plan.html">【1泊2日】宇和島の現存天守と鯛めし、佐田岬の段畑と灯台｜四国最西端まで車で行く</a></h3>
             <p>現存天守に登り、生の鯛をのせる南予の鯛めしを食べ、翌日は半島を西へ。石積みの段畑と、駐車場から1.8km歩いた先の灯台まで。運転が長い旅なので、そこも含めて時刻を組みました。</p>
             <a class="read-more" href="posts/uwajima-sadamisaki-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">山口・岩国／柳井</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/iwakuni-yanai-kintaikyo-1n2d-plan.html">【1泊2日】錦帯橋と岩国城、柳井の白壁 山口東部を電車で歩く｜広島から49分</a></h3>
             <p>木のアーチを渡り、ロープウェイで山の上の天守へ。翌日は在来線で35分、柳井の白壁と醤油蔵を歩きます。新幹線と在来線とバスだけで完結する2日間です。</p>
             <a class="read-more" href="posts/iwakuni-yanai-kintaikyo-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">栃木・鬼怒川／川治</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/kinugawa-kawaji-ryuokyo-1n2d-plan.html">【1泊2日】鬼怒川ライン下りと龍王峡、川治温泉｜浅草から特急2時間で渓谷を歩く</a></h3>
             <p>船で渓谷を下り、翌日は同じ谷を歩く。むささび橋の眺めと、川治温泉の湯まで。ライン下りが季節営業であること、薬師の湯が休館中であることも書いています。</p>
             <a class="read-more" href="posts/kinugawa-kawaji-ryuokyo-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">静岡・日本平／清水</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/shizuoka-nihondaira-miho-1n2d-plan.html">【1泊2日】日本平から久能山東照宮、三保松原と清水港｜富士山を山と海から見る</a></h3>
             <p>台地から見る富士山と、松原の向こうに見る富士山。国宝の社殿は石段80段の上にあります。午前に山、午前に海と、雲が湧く前に行く順番で組みました。</p>
             <a class="read-more" href="posts/shizuoka-nihondaira-miho-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">福岡・糸島</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/itoshima-sakurai-1n2d-plan.html">【1泊2日】糸島の夫婦岩と芥屋の大門、冬は牡蠣小屋｜博多から電車41分の海辺</a></h3>
             <p>注連縄で結ばれた夫婦岩、海からしか見えない断崖の洞窟、そして冬の牡蠣小屋。1回200円のバスで動きますが本数が少ないので、時刻表の読み方も入れました。</p>
             <a class="read-more" href="posts/itoshima-sakurai-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">佐賀・唐津／呼子</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/karatsu-yobuko-nanatsugama-1n2d-drive-plan.html">【1泊2日】呼子の朝市と七ツ釜、唐津城と虹の松原｜活きイカは昼に食べる佐賀ドライブ</a></h3>
             <p>朝市→七ツ釜の遊覧船→活きイカの昼食→名護屋城→鏡山、と海沿いを一筆書き。2日目は唐津城と虹の松原。営業時間が短い順に並べたので、朝は早起きが正解です。</p>
             <a class="read-more" href="posts/karatsu-yobuko-nanatsugama-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">岩手・遠野／花巻／一関</span>
             <div class="post-meta">2026.11.27 · 2泊3日</div>
             <h3><a href="posts/tono-hanamaki-geibikei-2n3d-plan.html">【2泊3日】遠野の民話と花巻の賢治、猊鼻渓の舟下り｜東京から新花巻経由で回る岩手</a></h3>
             <p>1日目は遠野で民話の場所を歩き、2日目は花巻で賢治の足跡と温泉、3日目は猊鼻渓の舟下り。釜石線と新幹線でつなぐ、車なしで成立する3日間です。</p>
             <a class="read-more" href="posts/tono-hanamaki-geibikei-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">鹿児島・奄美大島／加計呂麻島</span>
             <div class="post-meta">2026.11.27 · 2泊3日</div>
             <h3><a href="posts/amami-kakeroma-2n3d-plan.html">【2泊3日】奄美大島と加計呂麻島｜マングローブのカヌー、金作原の森、20分の船旅</a></h3>
             <p>1日目にマングローブのカヌー、2日目に金作原の森と加計呂麻島へ渡り、3日目は島でのんびりして帰る。直行便が1日1本しかない島だからこそ、到着日と出発日を無理に詰めないプランにしました。</p>
             <a class="read-more" href="posts/amami-kakeroma-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">北海道・帯広／十勝</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/obihiro-tokachi-shikaribetsu-1n2d-drive-plan.html">【1泊2日】帯広のばんえい競馬と然別湖｜豚丼、六花亭、十勝川温泉の欲張りドライブ</a></h3>
             <p>1日目は空港→帯広競馬場→十勝川温泉、2日目は朝の菓子店→然別湖→幸福駅→空港。馬と湖と温泉と甘いもの、十勝の看板を1泊で並べた欲張りな線です。</p>
             <a class="read-more" href="posts/obihiro-tokachi-shikaribetsu-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">福岡・北九州（門司港／小倉）</span>
             <div class="post-meta">2026.11.27 · 1泊2日</div>
             <h3><a href="posts/mojiko-sarakura-kokura-1n2d-plan.html">【1泊2日】門司港レトロと皿倉山の夜景、海峡を歩いて渡る｜東京から新幹線で北九州</a></h3>
             <p>門司港レトロを歩き、海峡を徒歩で渡り、夜は皿倉山から夜景を見る。焼きカレーと関門連絡船まで入れた、北九州の詰め合わせプランです。</p>
             <a class="read-more" href="posts/mojiko-sarakura-kokura-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">青森・下北半島（恐山／大間／佐井）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/shimokita-osorezan-omazaki-1n2d-plan.html">【1泊2日】恐山と大間崎、仏ヶ浦｜本州最北端まで行く下北半島の2日間</a></h3>
             <p>1日目は恐山に上がって湯小屋に入り、むつで一泊。2日目は大間崎で本州最北端に立ち、佐井港から仏ヶ浦へ船で渡る。バスの本数が少ない半島なので、時刻表から逆算した線です。</p>
             <a class="read-more" href="posts/shimokita-osorezan-omazaki-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">長崎・五島（福江島）</span>
             <div class="post-meta">2026.11.28 · 2泊3日</div>
             <h3><a href="posts/goto-fukuejima-church-cliff-2n3d-plan.html">【2泊3日】五島・福江島｜堂崎教会と大瀬埼の断崖、白い浜を3日で回る</a></h3>
             <p>1日目は堂崎教会と大瀬埼の断崖、2日目は鬼岳と高浜の白い浜、3日目は港町を歩いて船で帰る。1日1エリアに絞った、島の時間に合わせた3日間です。</p>
             <a class="read-more" href="posts/goto-fukuejima-church-cliff-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">大分・国東半島（宇佐／豊後高田／杵築）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/kunisaki-rokugo-usajingu-kitsuki-1n2d-plan.html">【1泊2日】宇佐神宮と国宝・富貴寺、両子寺と杵築｜大分・国東半島の六郷満山をたどる</a></h3>
             <p>宇佐神宮に参り、国宝の富貴寺大堂と真木大堂、紅葉の両子寺をたどって杵築に泊まる。2日目は着物で城下町を歩く、仏と坂の半島の旅です。</p>
             <a class="read-more" href="posts/kunisaki-rokugo-usajingu-kitsuki-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・伊那谷（高遠／天龍峡／昼神温泉）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/ina-takato-tenryu-hirugami-1n2d-plan.html">【1泊2日】高遠の桜と天龍峡の舟下り、昼神温泉｜新宿からバス1本で行く伊那谷</a></h3>
             <p>新宿からバスで伊那へ入り、高遠の城下町と桜、天龍峡の舟下り、最後に昼神温泉で一泊。山と川と湯を1本の線でつないだ、南信州の王道です。</p>
             <a class="read-more" href="posts/ina-takato-tenryu-hirugami-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">兵庫・但馬（出石／香住／餘部）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/izushi-kasumi-amarube-1n2d-plan.html">【1泊2日】出石皿そばと餘部鉄橋、香住ガニ｜大阪から特急3時間、但馬の城下町と日本海</a></h3>
             <p>出石で皿そばを積み上げ、香住の漁港でカニを食べ、餘部の空の駅から日本海を見下ろす。電車と徒歩でつながる、但馬の海と町の欲張りな線です。</p>
             <a class="read-more" href="posts/izushi-kasumi-amarube-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">千葉・銚子（犬吠埼／屏風ヶ浦／外川）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/choshi-inubosaki-byobugaura-1n2d-plan.html">【1泊2日】銚子・犬吠埼と屏風ヶ浦｜しおさいと銚電で行く、関東最東端の海と灯台</a></h3>
             <p>東京から特急1本で銚子へ。銚電で犬吠埼まで行って灯台に上り、翌朝は関東最東端の日の出を見る。帰り道に屏風ヶ浦の断崖を歩く、電車だけで完結する海辺の1泊2日です。</p>
             <a class="read-more" href="posts/choshi-inubosaki-byobugaura-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">岐阜・奥飛騨温泉郷（平湯／新穂高）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/okuhida-shinhotaka-onsen-1n2d-plan.html">【1泊2日】奥飛騨・新穂高ロープウェイと平湯温泉｜標高2,156mの雲の上へ、バスだけで行く北アルプス</a></h3>
             <p>高山からバスで奥飛騨の奥へ。平湯温泉に泊まり、翌朝に新穂高ロープウェイで2,156mの西穂高口へ。山頂の展望台から北アルプスの稜線を見て、夕方には東京へ戻る2日間です。</p>
             <a class="read-more" href="posts/okuhida-shinhotaka-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">愛媛・内子／大洲</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/uchiko-ozu-retro-town-1n2d-plan.html">【1泊2日】内子の町並みと大洲の城下町｜木蝋で栄えた白壁と肱川、特急宇和海でつなぐ愛媛の内陸</a></h3>
             <p>松山から特急で25分、木蝋で栄えた内子の白壁町並みへ。翌日は肱川沿いの大洲に移り、木造復元の天守と数寄屋の山荘を見る。海沿いではない愛媛の内陸を、電車と徒歩でたどる1泊2日です。</p>
             <a class="read-more" href="posts/uchiko-ozu-retro-town-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">島根・津和野（山口線）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/tsuwano-sl-yamaguchi-1n2d-plan.html">【1泊2日】SLやまぐち号で行く津和野｜千本鳥居と天空の城跡、山陰の小京都を歩く</a></h3>
             <p>東京を朝6時台に出て、新山口からSLやまぐち号に乗り換え。約2時間かけて津和野へ入り、千本鳥居の稲成神社と天空の城跡を歩く。帰りもSLという、山陰の小京都を1泊で味わう線です。</p>
             <a class="read-more" href="posts/tsuwano-sl-yamaguchi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">群馬・四万温泉（中之条／奥四万湖）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/shima-onsen-okushima-1n2d-plan.html">【1泊2日】四万温泉と奥四万湖｜元禄の湯に浸かり、四万ブルーの湖まで歩く湯治の2日間</a></h3>
             <p>上野から特急とバスを乗り継いで、四万川の谷へ。無料の共同浴場と元禄の湯に入り、翌日は日向見薬師堂から摩耶の滝、四万ブルーの奥四万湖まで歩く。湯と水の2日間です。</p>
             <a class="read-more" href="posts/shima-onsen-okushima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">鳥取・大山／三朝温泉</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/daisen-misasa-kurayoshi-1n2d-plan.html">【1泊2日】鳥取・大山と三朝温泉｜石畳の参道とラジウムの湯、路線バスで登る霊峰</a></h3>
             <p>羽田から米子へ飛び、路線バスで大山寺まで上がって石畳の参道を歩く。標高700mの宿坊街に泊まり、翌日はバスとJRを乗り継いで三朝温泉へ。川辺の河原風呂と元湯の株湯に入って帰る、山と湯の1泊2日です。</p>
             <a class="read-more" href="posts/daisen-misasa-kurayoshi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・野沢温泉（飯山）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/nozawaonsen-iiyama-1n2d-plan.html">【1泊2日】長野・野沢温泉｜13の外湯を巡る、北陸新幹線と直通バスで行く湯の町</a></h3>
             <p>新幹線で飯山へ、直通バスで25分。野沢温泉は13の外湯がすべて無料の湯の町です。大湯、熊の手洗湯、真湯をはしごして、麻釜の湯けむりを見に行く。雪支度だけ持って出かける1泊2日です。</p>
             <a class="read-more" href="posts/nozawaonsen-iiyama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">沖縄・慶良間諸島（座間味／阿嘉）</span>
             <div class="post-meta">2026.11.28 · 2泊3日</div>
             <h3><a href="posts/kerama-zamami-aka-2n3d-plan.html">【2泊3日】沖縄・慶良間諸島 座間味と阿嘉｜フェリーで渡る、ケラマブルーの海と島時間</a></h3>
             <p>那覇からフェリーで2時間。座間味島で古座間味ビーチと阿真ビーチ、高月山の展望台をめぐって1泊。翌日は阿嘉島へ渡り、ニシ浜で泳いで島の宿にもう1泊。船と村営バスだけで島を回る2泊3日です。</p>
             <a class="read-more" href="posts/kerama-zamami-aka-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">和歌山・那智勝浦／串本</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/nachikatsuura-kushimoto-1n2d-plan.html">【1泊2日】那智勝浦と串本｜那智の滝と本州最南端、まぐろの港を鉄道でつなぐ</a></h3>
             <p>特急くろしおで紀伊半島の南端へ。大門坂の石段を上って那智の滝と熊野那智大社を参拝し、港町で生まぐろを食べて1泊。翌日は串本へ移動して、本州最南端の潮岬と橋杭岩を見る1泊2日です。</p>
             <a class="read-more" href="posts/nachikatsuura-kushimoto-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">北海道・釧路湿原（塘路／鶴居）</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/kushiro-shitsugen-toro-1n2d-plan.html">【1泊2日】釧路湿原と塘路｜タンチョウと大観望、釧網本線で行く冬のはじまりの湿原</a></h3>
             <p>羽田から釧路へ飛び、釧網本線で塘路へ。湿原を見下ろす展望台を歩き、湖畔の宿に泊まる。翌朝は細岡の大観望、午後は鶴居でタンチョウの給餌を見て帰る。車なしで湿原を味わう1泊2日です。</p>
             <a class="read-more" href="posts/kushiro-shitsugen-toro-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="2n3d">
             <span class="area-tag">北海道・利尻島／礼文島</span>
             <div class="post-meta">2026.11.28 · 2泊3日</div>
             <h3><a href="posts/rishiri-rebun-2n3d-plan.html">【2泊3日】利尻島と礼文島｜羽田1便で渡る最果ての2島、フェリーと路線バスで花の岬へ</a></h3>
             <p>羽田を昼前に出て稚内へ、その日のうちにフェリーで礼文島へ渡る。翌朝いちばんのバスでスコトン岬に立ち、昼の便で利尻島へ移って姫沼とオタトマリ沼を回る。日本最北の2島を、飛行機とフェリーと路線バスだけでつなぐ2泊3日です。</p>
             <a class="read-more" href="posts/rishiri-rebun-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="2n3d">
             <span class="area-tag">島根・隠岐（島後）</span>
             <div class="post-meta">2026.11.28 · 2泊3日</div>
             <h3><a href="posts/oki-dogo-2n3d-plan.html">【2泊3日】島根・隠岐（島後）｜ローソク島の夕日と壇鏡の滝、フェリーで渡る島の2泊</a></h3>
             <p>松江からフェリーで2時間25分、隠岐の島へ渡る。1日目の夕方は遊覧船でローソク島に夕日を灯し、2日目は滝と一宮を車で回る。帰りは島前3島を船窓から見ながら境港へ抜ける、日本海の島の2泊3日です。</p>
             <a class="read-more" href="posts/oki-dogo-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">滋賀・比叡山／坂本</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/hieizan-sakamoto-1n2d-plan.html">【1泊2日】比叡山延暦寺と坂本｜坂本ケーブルで三塔を歩き、門前町と雄琴温泉に泊まる</a></h3>
             <p>京都から20分で、山の上の別世界へ。日本一長いケーブルカーで上がり、東塔・西塔・横川を歩いて回る。翌日は門前町の坂本で日吉大社に参り、雄琴温泉で汗を流す。京都の隣にある、静かな山寺の1泊2日です。</p>
             <a class="read-more" href="posts/hieizan-sakamoto-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">山形・米沢／赤湯温泉</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/yonezawa-akayu-onsen-1n2d-plan.html">【1泊2日】山形・米沢と赤湯温泉｜上杉の城下町と米沢牛、120円の公衆浴場で締める</a></h3>
             <p>東京から新幹線で2時間、上杉謙信を祀る城下町へ。米沢牛の昼食、上杉家の宝物、国宝の屏風を見て、夕方は赤湯温泉へ移る。翌日は三羽のうさぎで知られる熊野大社に参り、120円の公衆浴場で締める1泊2日です。</p>
             <a class="read-more" href="posts/yonezawa-akayu-onsen-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">福島・いわき／小名浜</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/iwaki-hawaiians-onahama-1n2d-plan.html">【1泊2日】福島・いわき｜ハワイアンズの温水プールと小名浜の潮目、上野から特急2時間15分</a></h3>
             <p>上野から特急で2時間、温泉を使った巨大な温水プールへ。フラのショーとスライダーで1日遊び、翌日は小名浜の水族館で潮目の海を見る。雨でも予定が崩れない、冬に強い1泊2日です。</p>
             <a class="read-more" href="posts/iwaki-hawaiians-onahama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="2n3d">
             <span class="area-tag">長崎・対馬</span>
             <div class="post-meta">2026.11.28 · 2泊3日</div>
             <h3><a href="posts/tsushima-2n3d-plan.html">【2泊3日】長崎・対馬｜福岡乗継で渡り、浅茅湾と和多都美神社から北端の韓国展望所へ</a></h3>
             <p>福岡で乗り継いで島の南端・厳原へ入り、翌日は車で海沿いの国道382号を北へ。浅茅湾の入り組んだ入り江、海の上の鳥居が立つ和多都美神社、烏帽子岳の展望を経て、最後は北端の韓国展望所から海の向こうを見る。帰りはジェットフォイルで博多へ抜ける、島を縦に走る2泊3日です。</p>
             <a class="read-more" href="posts/tsushima-2n3d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">愛媛・大洲／内子／宇和島</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/ozu-uchiko-uwajima-1n2d-plan.html">【1泊2日】愛媛・大洲と宇和島｜特急宇和海で南下し、下灘駅の夕日と伊予の小京都、鯛めしで終わる</a></h3>
             <p>松山から特急で40分、肱川沿いの小京都・大洲へ。城と山荘を歩いたら、夕方は海沿いの無人駅まで足を伸ばす。翌日は宇和島で城と庭園、そして鯛の刺身をご飯にかける宇和島鯛めし。帰り道に内子の漆喰壁の町並みをのぞく、南予の1泊2日です。</p>
             <a class="read-more" href="posts/ozu-uchiko-uwajima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">青森・秋田／五能線・十二湖</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/gohon-line-juniko-shirakami-1n2d-plan.html">【1泊2日】五能線と十二湖｜リゾートしらかみで日本海を南下、青池の青と弘前の城下町</a></h3>
             <p>秋田を朝出て、海沿いの五能線をのんびり南下。十二湖で降りてブナ林の先にある青い池まで歩き、午後は再び列車で弘前へ。翌日は城と武家屋敷、そして五所川原の巨大な山車を見て帰る。車なしで成立する、日本海の電車旅です。</p>
             <a class="read-more" href="posts/gohon-line-juniko-shirakami-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">大分・日田／耶馬渓</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/hita-yabakei-1n2d-drive-plan.html">【1泊2日】日田と耶馬渓｜天領の豆田町から青の洞門、一目八景の岩峰へ車で抜ける</a></h3>
             <p>博多から特急で1時間15分、天領として栄えた日田へ。豆田町の町家と私塾を歩き、昼は日田やきそば。午後は車で山あいに入り、人力で掘られた青の洞門、断崖の羅漢寺、そして深耶馬渓の岩峰を見上げて泊まる。翌日は中津から揚げで締める、九州の内陸ドライブです。</p>
             <a class="read-more" href="posts/hita-yabakei-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">北海道・ニセコ／積丹</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/niseko-shakotan-1n2d-drive-plan.html">【1泊2日】ニセコと積丹半島｜高速バスで倶知安へ入り、神威岬と積丹ブルーを車で追う</a></h3>
             <p>札幌から高速バスで2時間半、羊蹄山のふもとのニセコへ。温泉に泊まり、翌日は日本海側へ抜けて積丹半島を一周する。断崖の神威岬、エメラルドの島武意海岸、余市の蒸溜所と海の幸。車窓がずっと山と海の2日間です。</p>
             <a class="read-more" href="posts/niseko-shakotan-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">東京・伊豆大島</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/tokyo-oshima-miharayama-1n2d-plan.html">【1泊2日】東京・伊豆大島｜竹芝からジェット船1時間45分、三原山のお鉢巡りと波浮港の港町</a></h3>
             <p>東京の島なのに、着けば火山と海だけ。竹芝を朝8時35分に出るジェット船で、10時20分には大島の港に立っています。初日は南の波浮港で港町を歩き、元町の温泉に入って泊まる。2日目は路線バスで三原山の山頂口まで上がり、火口を一周して、夕方の船で東京へ戻る1泊2日です。</p>
             <a class="read-more" href="posts/tokyo-oshima-miharayama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">山梨・清里／八ヶ岳南麓</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/kiyosato-yatsugatake-1n2d-plan.html">【1泊2日】山梨・清里と八ヶ岳南麓｜特急あずさと小海線で上がる、標高1,300mの高原を歩く旅</a></h3>
             <p>新宿から特急で2時間、小淵沢で小さな高原列車に乗り換えれば、清里はもう目の前。駅前の森と工芸店をひやかし、牧草地の向こうの宿まで歩く。翌朝は高原の遊歩道を森へ入り、富士山と八ヶ岳を同時に見て、夕方の列車で下る。車なしで組める高原の1泊2日です。</p>
             <a class="read-more" href="posts/kiyosato-yatsugatake-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">愛知・常滑／半田</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/tokoname-handa-chita-1n2d-plan.html">【1泊2日】愛知・常滑と半田｜やきもの散歩道と酢の蔵、知多半島を名鉄で渡る産業旅</a></h3>
             <p>焼き物の町と、酢と酒の町。名鉄に乗って30分ずつずらせば、知多半島の産業の歴史が続けて見られます。1日目は常滑の路地を歩いて煙突と土管坂を抜け、窯の博物館で半日。2日目は半田に渡って、運河沿いの蔵と赤レンガのビール工場跡へ。電車だけで完結する1泊2日です。</p>
             <a class="read-more" href="posts/tokoname-handa-chita-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">北海道・松前／江差</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/matsumae-esashi-1n2d-drive-plan.html">【1泊2日】北海道・松前と江差｜最北の城下町とニシンで栄えた港を、レンタカーで西へ</a></h3>
             <p>北海道の西の端に、江戸時代の面影を残す2つの町があります。ニシンと北前船で栄えた江差の坂と蔵、北海道唯一の城下町・松前の城と武家屋敷。どちらも駅がなく、車でしか動けません。函館を朝に出て西へ走り、日本海沿いを1泊で往復する、道南の静かな旅です。</p>
             <a class="read-more" href="posts/matsumae-esashi-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">広島・鞆の浦／福山</span>
             <div class="post-meta">2026.11.28 · 1泊2日</div>
             <h3><a href="posts/tomonoura-fukuyama-1n2d-plan.html">【1泊2日】広島・鞆の浦と福山｜潮待ちの港町に泊まり、常夜燈と対潮楼、断崖の阿伏兎観音へ</a></h3>
             <p>瀬戸内海の真ん中、潮の満ち引きを待つために船が集まった港があります。常夜燈と雁木がそのまま残る鞆の浦。港を見下ろす客殿で海を眺め、渡船で島に渡り、港町の宿に泊まる。翌日は福山城に上がり、断崖の朱い観音堂まで足を伸ばす。新幹線で行ける港町の1泊2日です。</p>
             <a class="read-more" href="posts/tomonoura-fukuyama-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chubu_hokuriku" data-days="1n2d">
             <span class="area-tag">三重・伊賀上野／関宿</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/iga-ueno-seki-juku-1n2d-plan.html">【1泊2日】三重・伊賀上野と関宿｜忍者屋敷と東海道の宿場町、伊賀鉄道とJRでつなぐ</a></h3>
             <p>忍者屋敷のからくりと、藤堂高虎の高石垣。初日は上野公園に集まる見どころを歩き、2日目はJRで一つ北の宿場町・関宿へ。関西本線は1時間に1本前後なので、帰りの時刻を先に決めてから町に入るのがコツです。</p>
             <a class="read-more" href="posts/iga-ueno-seki-juku-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">京都・美山／るり渓</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/miyama-rurikei-kyoto-1n2d-drive-plan.html">【1泊2日】京都・美山とるり渓｜かやぶきの里に泊まり、京都の奥の渓谷を車で下る</a></h3>
             <p>京都の奥に、茅葺き屋根が39棟並ぶ集落があります。昼の観光客が帰ったあとの静けさを狙って集落に泊まり、翌日は園部の渓谷へ下る。車があれば、この2つは1時間でつながります。</p>
             <a class="read-more" href="posts/miyama-rurikei-kyoto-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="chugoku_shikoku" data-days="1n2d">
             <span class="area-tag">高知・室戸岬</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/muroto-misaki-kochi-1n2d-plan.html">【1泊2日】高知・室戸岬｜ごめん・なはり線とバスで行く、地質と海の岬めぐり</a></h3>
             <p>砂浜のない岬。岩礁の遊歩道を2km歩くと、かつて海底だった地層が目の前に出てきます。行きは電車とバスを乗り継いで2時間半、帰りも同じ道。移動が半分を占めるからこそ、岬に立っている時間が濃くなります。</p>
             <a class="read-more" href="posts/muroto-misaki-kochi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">鹿児島・霧島</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/kirishima-jingu-maruo-onsen-1n2d-drive-plan.html">【1泊2日】鹿児島・霧島｜国宝の霧島神宮と丸尾温泉、えびの高原の池めぐり</a></h3>
             <p>空港から車で40分で、国宝の社殿の前に立てます。午後は温泉街の滝と遊歩道、翌朝は標高1,200mの高原へ。霧島は「移動が短いのに、標高と景色がどんどん変わる」場所です。</p>
             <a class="read-more" href="posts/kirishima-jingu-maruo-onsen-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">宮城・気仙沼／南三陸</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/kesennuma-minamisanriku-1n2d-drive-plan.html">【1泊2日】宮城・気仙沼と南三陸｜リアス海岸の港町を、震災の記憶ごと歩く</a></h3>
             <p>リアス海岸の入り江に、港町が2つ並んでいます。南三陸の商店街と気仙沼の市場、そして震災の遺構。海の幸を食べるだけの旅にはできない土地だから、順番を丁寧に組みました。</p>
             <a class="read-more" href="posts/kesennuma-minamisanriku-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">長野・木曽路（奈良井・上松・木曽福島）</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/kiso-narai-nezame-kisofukushima-1n2d-plan.html">【1泊2日】木曽路・奈良井宿と寝覚の床、木曽福島｜特急あずさで入り、中山道と木曽川の峡谷をたどる</a></h3>
             <p>塩尻から一駅ずつ木曽谷に入ると、町並みのすぐ横を中央本線が走ります。奈良井宿に泊まり、翌朝は上松の峡谷と木曽福島の関所跡へ。急ぐ要素のない、電車だけで完結する2日間です。</p>
             <a class="read-more" href="posts/kiso-narai-nezame-kisofukushima-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="hokkaido_tohoku" data-days="1n2d">
             <span class="area-tag">宮城・鳴子温泉郷／鳴子峡</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/naruko-onsen-gorge-kokeshi-1n2d-plan.html">【1泊2日】宮城・鳴子温泉郷と鳴子峡｜こけしの町で湯めぐり、深さ100mの渓谷を歩く</a></h3>
             <p>こけしが並ぶ駅を降りると、そこは硫黄のにおいのする湯の町。初日はこけし館と町の湯、2日目はタクシーで鳴子峡へ上がり、遊歩道を歩いて下ります。</p>
             <a class="read-more" href="posts/naruko-onsen-gorge-kokeshi-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kyushu_okinawa" data-days="1n2d">
             <span class="area-tag">熊本・山鹿温泉／八千代座</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/yamaga-onsen-yachiyoza-1n2d-plan.html">【1泊2日】熊本・山鹿温泉と八千代座｜芝居小屋と灯籠、さくら湯に浸かる町</a></h3>
             <p>明治の芝居小屋に、和紙の灯籠、木造の温泉。山鹿はコンパクトな町なので、1日目は歩いて全部回れます。2日目は熊本城へ戻る、欲張りな2日間です。</p>
             <a class="read-more" href="posts/yamaga-onsen-yachiyoza-1n2d-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kansai" data-days="1n2d">
             <span class="area-tag">兵庫・丹波篠山／竹田城跡</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/tamba-sasayama-takeda-castle-1n2d-drive-plan.html">【1泊2日】丹波篠山と竹田城跡｜城下町の黒豆と、雲海に浮かぶ天空の城を車でつなぐ</a></h3>
             <p>黒豆とデカンショ節の城下町に泊まり、翌朝は雲海の時間に竹田城跡へ。石垣の上に立つと、町が霧の下に見えます。車があると、この2つは1時間でつながります。</p>
             <a class="read-more" href="posts/tamba-sasayama-takeda-castle-1n2d-drive-plan.html">記事を読む →</a>
           </article>
-          <article class="post-card">
+          <article class="post-card" data-region="kanto_koshinetsu" data-days="1n2d">
             <span class="area-tag">新潟・上越（高田・春日山）／赤倉温泉</span>
             <div class="post-meta">2026.11.29 · 1泊2日</div>
             <h3><a href="posts/joetsu-takada-akakura-onsen-1n2d-plan.html">【1泊2日】上越・高田と春日山、赤倉温泉｜雁木の町と上杉謙信の城、山あいの湯へ</a></h3>
@@ -3283,14 +3329,14 @@
         <h2 class="section-heading">ポイ活・ハピタス解説（アーカイブ）</h2>
         <p class="section-lead">旅の予約前に知っておきたい、ポイントサイトの基本。以前に書いた2本はこちらに残しています（内容は作成時点のものです）。</p>
 
-        <article class="post-card">
+        <article class="post-card" data-region="poikatsu" data-days="other">
           <div class="post-meta">2026.11.22 · ハピタス入門</div>
           <h3><a href="posts/hapitas-start-guide.html">ハピタスの始め方と紹介特典の受け取り手順まとめ</a></h3>
           <p>登録・メール認証・紹介コードの入力まで、最初につまずきやすいポイントを順番に整理しました。</p>
           <a class="read-more" href="posts/hapitas-start-guide.html">記事を読む →</a>
         </article>
 
-        <article class="post-card">
+        <article class="post-card" data-region="poikatsu" data-days="other">
           <div class="post-meta">2026.11.22 · 買い物・ポイ活</div>
           <h3><a href="posts/hapitas-double-points.html">宿・交通の予約前に！ポイント二重取りの基本ルート</a></h3>
           <p>予約サイトを開く前にハピタスを経由する手順と、ポイントが付かないときのよくある原因をまとめました。</p>
@@ -3300,6 +3346,12 @@
     </div>
 
     <aside class="side-col">
+      <div class="side-widget">
+        <h3>旅の準備ガイド</h3>
+        <p class="small-text">日帰り・1泊2日・ドライブ旅別の持ち物チェックリストと、宿・交通・体験を予約する前に知っておきたい準備の手順です。</p>
+        <a class="btn-secondary" href="guides/travel-prep-and-deals.html">持ち物リストを見る</a>
+      </div>
+
       <div class="side-widget">
         <h3>旅費をお得にするポイ活</h3>
         <p class="small-text">宿・交通の予約サイトを開く前にハピタスを経由すると、普段の予約にポイントが上乗せされます。還元率や対象サービスは時期で変わるため、公式で確認してください。</p>
@@ -3326,5 +3378,99 @@
       <p>&copy; 2026 旅とお得のモデルコース帖</p>
     </div>
   </footer>
+  <script>
+  (function () {
+    var finder = document.getElementById('finder');
+    if (!finder || !window.document.querySelectorAll) { return; }
+    finder.hidden = false;
+
+    var qInput = document.getElementById('finder-q');
+    var resetBtn = document.getElementById('finder-reset');
+    var countEl = document.getElementById('finder-count');
+    var areaBtns = finder.querySelectorAll('[data-area]');
+    var daysBtns = finder.querySelectorAll('[data-days]');
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.post-card'));
+    var sections = Array.prototype.slice.call(document.querySelectorAll('.posts-section, .archive-section'));
+    var total = cards.length;
+    var state = { area: 'all', days: 'all', q: '' };
+
+    cards.forEach(function (card) {
+      var area = card.querySelector('.area-tag');
+      var title = card.querySelector('h3');
+      var desc = card.querySelector('p');
+      var meta = card.querySelector('.post-meta');
+      card._haystack = [area ? area.textContent : '', title ? title.textContent : '',
+        desc ? desc.textContent : '', meta ? meta.textContent : ''].join(' ').toLowerCase();
+    });
+
+    function apply() {
+      var q = state.q.toLowerCase().replace(/^\s+|\s+$/g, '');
+      var shown = 0;
+      cards.forEach(function (card) {
+        var ok = true;
+        if (state.area !== 'all' && card.getAttribute('data-region') !== state.area) { ok = false; }
+        if (ok && state.days !== 'all' && card.getAttribute('data-days') !== state.days) { ok = false; }
+        if (ok && q && card._haystack.indexOf(q) === -1) { ok = false; }
+        if (ok) { card.classList.remove('is-hidden'); shown++; } else { card.classList.add('is-hidden'); }
+      });
+      sections.forEach(function (section) {
+        var visible = section.querySelectorAll('.post-card:not(.is-hidden)').length;
+        if (visible === 0) { section.classList.add('is-empty'); } else { section.classList.remove('is-empty'); }
+      });
+      var filtering = (state.area !== 'all' || state.days !== 'all' || q !== '');
+      if (shown === 0) {
+        countEl.textContent = '条件に合う記事がありませんでした。キーワードを短くするか、絞り込みを解除してみてください。';
+        countEl.classList.add('is-zero');
+      } else if (filtering) {
+        countEl.textContent = shown + '本を表示中（全' + total + '本）';
+        countEl.classList.remove('is-zero');
+      } else {
+        countEl.textContent = '全' + total + '本を表示中';
+        countEl.classList.remove('is-zero');
+      }
+    }
+
+    function selectChip(buttons, key, value) {
+      state[key] = value;
+      Array.prototype.forEach.call(buttons, function (btn) {
+        var active = btn.getAttribute('data-' + key) === value;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    Array.prototype.forEach.call(areaBtns, function (btn) {
+      btn.addEventListener('click', function () {
+        selectChip(areaBtns, 'area', btn.getAttribute('data-area'));
+        apply();
+      });
+    });
+    Array.prototype.forEach.call(daysBtns, function (btn) {
+      btn.addEventListener('click', function () {
+        selectChip(daysBtns, 'days', btn.getAttribute('data-days'));
+        apply();
+      });
+    });
+
+    var timer = null;
+    qInput.addEventListener('input', function () {
+      state.q = qInput.value;
+      if (timer) { clearTimeout(timer); }
+      timer = setTimeout(apply, 120);
+    });
+    qInput.addEventListener('search', function () { state.q = qInput.value; apply(); });
+
+    resetBtn.addEventListener('click', function () {
+      qInput.value = '';
+      state.q = '';
+      selectChip(areaBtns, 'area', 'all');
+      selectChip(daysBtns, 'days', 'all');
+      apply();
+      qInput.focus();
+    });
+
+    apply();
+  })();
+  </script>
 </body>
 </html>
