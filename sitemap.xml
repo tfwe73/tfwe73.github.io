@@ -1188,4 +1188,34 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/tokyo-takaosan-hatsuhinode-daytrip-plan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/nara-asuka-kofun-cycling-1n2d-plan.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/fukuoka-munakata-oshima-uminonakamichi-1n2d-plan.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/kumamoto-hitoyoshi-kuma-onsen-1n2d-plan.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/akita-yokote-yuzawa-kamakura-inukko-1n2d-plan.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
