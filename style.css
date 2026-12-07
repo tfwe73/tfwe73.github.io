@@ -1186,6 +1186,8 @@ img {
 
 .bk-card__cta {
   margin: 0;
+  font-size: 0;
+  line-height: 0;
 }
 
 .bk-card__cta a {
@@ -1225,6 +1227,7 @@ img {
 
 .bk-links li {
   margin: 0;
+  line-height: 1.6;
 }
 
 .bk-links a {
