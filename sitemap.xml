@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tfwe73.github.io/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1701,6 +1701,36 @@
   <url>
     <loc>https://tfwe73.github.io/posts/miyagi-ishinomaki-onagawa-1n2d-plan.html</loc>
     <lastmod>2026-12-06T04:47:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/seoul-winter-festival-2n3d-plan.html</loc>
+    <lastmod>2026-12-07T16:41:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/taipei-jiufen-shifen-2n3d-plan.html</loc>
+    <lastmod>2026-12-07T17:12:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/gunma-numata-fukiware-oigami-1n2d-plan.html</loc>
+    <lastmod>2026-12-07T10:08:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/wakayama-arida-yuasa-shirasaki-1n2d-plan.html</loc>
+    <lastmod>2026-12-07T15:56:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/ibaraki-tsuchiura-kasumigaura-1n2d-plan.html</loc>
+    <lastmod>2026-12-07T09:31:00+09:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
