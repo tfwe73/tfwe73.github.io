@@ -65,11 +65,11 @@ img {
 .post-pr {
   margin: 0 0 18px;
   padding: 10px 14px;
-  font-size: 12.5px;
+  font-size: 13px;
   line-height: 1.7;
-  color: var(--muted);
-  background: #f7f6f2;
-  border-left: 3px solid #c9bfa8;
+  color: #55504a;
+  background: #f5f2ea;
+  border-left: 3px solid #b9a97f;
   border-radius: 4px;
 }
 
