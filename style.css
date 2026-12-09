@@ -1364,3 +1364,13 @@ img {
     font-size: 13.5px;
   }
 }
+
+/* ---------- guides-section（トップのガイド一覧） ---------- */
+
+.guides-section {
+  margin-bottom: 30px;
+}
+
+.guides-section .section-heading {
+  margin-bottom: 6px;
+}
