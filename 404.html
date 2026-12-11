@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<script>
+/* 旧リポジトリ名時代のURL（/lrki1111/...）を新URL（/...）へ即時転送する */
+(function () {
+  var OLD = '/lrki1111';
+  var p = window.location.pathname || '';
+  var pl = p.toLowerCase();
+  if (pl === OLD || pl.indexOf(OLD + '/') === 0) {
+    var rest = p.slice(OLD.length);
+    if (rest === '') { rest = '/'; }
+    window.location.replace(
+      'https://tfwe73.github.io' + rest + window.location.search + window.location.hash
+    );
+    return;
+  }
+  /* 通常の404閲覧のみGA4で計測（転送時はタグを読み込まない） */
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', 'G-6TRY2S5TGH');
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-6TRY2S5TGH';
+  document.head.appendChild(s);
+})();
+</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ページが見つかりません（404）｜旅とお得のモデルコース帖</title>
+  <meta name="description" content="お探しのページは見つかりませんでした。トップページまたはカテゴリ一覧から目的の旅行プランをお探しください。">
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="pr-badge">PR・アフィリエイトプログラム参加サイト</p>
+      <p class="site-title"><a href="/">旅とお得のモデルコース帖</a></p>
+      <p class="site-desc">定番の旅行プラン・実際の回り方と、旅費をお得にするポイ活メモ</p>
+      <nav class="site-nav" aria-label="サイト内メニュー">
+        <a href="/">ホーム</a>
+        <a href="/categories.html">カテゴリから探す</a>
+        <a href="/guides/travel-prep-and-deals.html">旅の準備ガイド</a>
+        <a href="/categories.html#poikatsu">ポイ活・節約術</a>
+        <a href="/contact.html">運営者情報・お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <div class="main-col">
+      <nav class="breadcrumb"><a href="/">ホーム</a> &gt; 404 ページが見つかりません</nav>
+      <article class="article-body">
+        <div class="post-meta">404 Not Found</div>
+        <h1>ページが見つかりません</h1>
+
+        <div class="lead">
+          <p>お探しのページは、移動したか、URLが変わったか、削除された可能性があります。</p>
+        </div>
+
+        <div class="note-box">
+          <noscript>
+            <p>お探しのページが旧URL（<code>/lrki1111/...</code>）の場合は、先頭の <code>/lrki1111</code> を外した新しいURLでご覧いただけます。</p>
+          </noscript>
+          <p>下のリンクから目的の旅行プランをお探しください。</p>
+        </div>
+
+        <h2>サイト内のご案内</h2>
+        <ul>
+          <li><a href="/">トップページ（新着記事・モデルコース一覧）</a></li>
+          <li><a href="/categories.html">カテゴリから探す（国内・海外・日帰り・1泊2日など）</a></li>
+          <li><a href="/guides/travel-prep-and-deals.html">旅の準備ガイド（予約・持ち物・お得な買い方）</a></li>
+          <li><a href="/contact.html">運営者情報・お問い合わせ</a></li>
+        </ul>
+
+        <h2>よく読まれているモデルコース</h2>
+        <ul>
+          <li><a href="/posts/choshi-inubosaki-byobugaura-1n2d-plan.html">千葉・銚子／犬吠埼・屏風ヶ浦 1泊2日</a></li>
+          <li><a href="/posts/yokohama-chinatown-minatomirai-1n2d-plan.html">神奈川・横浜／中華街／みなとみらい 1泊2日</a></li>
+          <li><a href="/posts/tono-hanamaki-geibikei-2n3d-plan.html">岩手・遠野／花巻／一関 2泊3日</a></li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>※掲載しているプラン・時間・料金の目安は作成時点のものです。最新情報は各施設・交通機関の公式サイトをご確認ください。</p>
+      <p>※当サイトはPR・アフィリエイトプログラムに参加しています。 <a href="/posts/hapitas-start-guide.html">ハピタスの紹介についてはこちら</a></p>
+      <p class="footer-links"><a href="/privacy.html">プライバシーポリシー・免責事項</a>｜<a href="/contact.html">運営者情報・お問い合わせ</a></p>
+      <p>&copy; 2026 旅とお得のモデルコース帖</p>
+    </div>
+  </footer>
+</body>
+</html>
