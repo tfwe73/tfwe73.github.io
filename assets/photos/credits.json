@@ -1378,5 +1378,65 @@
   "width": 960,
   "height": 540,
   "bytes": 117062
+ },
+ "jordan-amman-petra-wadi-rum-dead-sea-4n6d-plan": {
+  "file": "assets/photos/jordan-petra-treasury.jpg",
+  "title": "File:Petra, Jordan -The Treasury.JPG",
+  "artist": "Davidchocron",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Petra,_Jordan_-The_Treasury.JPG",
+  "alt": "ペトラ遺跡の宝物殿（アル・ハズネ）の赤い岩のファサード",
+  "width": 960,
+  "height": 540,
+  "bytes": 132983
+ },
+ "taiwan-alishan-chiayi-sakura-sunrise-2n3d-plan": {
+  "file": "assets/photos/taiwan-alishan-sakura.jpg",
+  "title": "File:Alishan Cherry Blossom King and Alishan House 20150321.jpg",
+  "artist": "Jerry Lai",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Alishan_Cherry_Blossom_King_and_Alishan_House_20150321.jpg",
+  "alt": "阿里山の満開の桜と阿里山賓館",
+  "width": 960,
+  "height": 540,
+  "bytes": 189538
+ },
+ "croatia-dubrovnik-hvar-split-4n6d-plan": {
+  "file": "assets/photos/croatia-dubrovnik-walls.jpg",
+  "title": "File:Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 04.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG",
+  "alt": "アドリア海に突き出たドゥブロヴニク旧市街と城壁",
+  "width": 960,
+  "height": 540,
+  "bytes": 119845
+ },
+ "korea-chuncheon-nami-island-gapyeong-2n3d-plan": {
+  "file": "assets/photos/korea-nami-island-ferry.jpg",
+  "title": "File:Gapyeong-Nami Island Ferry.jpg",
+  "artist": "Minseong Kim",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Gapyeong-Nami_Island_Ferry.jpg",
+  "alt": "北漢江から南怡島へ渡るフェリー",
+  "width": 960,
+  "height": 540,
+  "bytes": 106820
+ },
+ "wakayama-castle-kimiidera-kada-sakura-1n2d-plan": {
+  "file": "assets/photos/wakayama-kimiidera-sakura.jpg",
+  "title": "File:桜と紀三井寺(Kimii-dera Temple with Cherry blossoms) 02 Apr, 2016 - panoramio.jpg",
+  "artist": "Hiroaki Kaneko",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:%E6%A1%9C%E3%81%A8%E7%B4%80%E4%B8%89%E4%BA%95%E5%AF%BA(Kimii-dera_Temple_with_Cherry_blossoms)_02_Apr,_2016_-_panoramio.jpg",
+  "alt": "桜に彩られた紀三井寺の多宝塔",
+  "width": 960,
+  "height": 540,
+  "bytes": 196752
  }
 }
