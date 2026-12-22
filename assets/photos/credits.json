@@ -358,5 +358,65 @@
   "width": 960,
   "height": 540,
   "bytes": 57787
+ },
+ "china-harbin-ice-snow-world-3n4d-plan": {
+  "file": "assets/photos/harbin-ice-snow-world.jpg",
+  "title": "File:Snow and Ice World festival in Harbin, China (3238519038).jpg",
+  "artist": "Rincewind42",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Snow_and_Ice_World_festival_in_Harbin,_China_(3238519038).jpg",
+  "alt": "ハルビン氷雪大世界の夜の氷の城",
+  "width": 960,
+  "height": 540,
+  "bytes": 89994
+ },
+ "norway-tromso-aurora-fjord-4n6d-plan": {
+  "file": "assets/photos/tromso-aurora.jpg",
+  "title": "File:Green Northern Lights Tromsø (Unsplash).jpg",
+  "artist": "Adithya Ananth",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Green_Northern_Lights_Troms%C3%B8_(Unsplash).jpg",
+  "alt": "トロムソの雪の山に広がる緑のオーロラ",
+  "width": 960,
+  "height": 540,
+  "bytes": 44868
+ },
+ "canada-quebec-montreal-winter-carnival-4n6d-plan": {
+  "file": "assets/photos/quebec-city-winter.jpg",
+  "title": "File:Château Frontenac after a freezing rain day in Quebec city.jpg",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg",
+  "alt": "雪に覆われたケベック旧市街とシャトー・フロンテナック",
+  "width": 960,
+  "height": 540,
+  "bytes": 119673
+ },
+ "maldives-water-villa-resort-5n7d-plan": {
+  "file": "assets/photos/maldives-water-villa.jpg",
+  "title": "File:Diamonds Thudufushi Beach and Water Villas, May 2017 -04.jpg",
+  "artist": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-04.jpg",
+  "alt": "モルディブの水上ヴィラとターコイズブルーのラグーン",
+  "width": 960,
+  "height": 540,
+  "bytes": 76872
+ },
+ "shiga-koka-shigaraki-ninja-pottery-1n2d-plan": {
+  "file": "assets/photos/shigaraki-tanuki.jpg",
+  "title": "File:Tanuki Mura, Shigaraki Tōen 01.jpg",
+  "artist": "Motokoka",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Tanuki_Mura,_Shigaraki_T%C5%8Den_01.jpg",
+  "alt": "信楽たぬき村の入口に立つ大きなたぬきの焼き物",
+  "width": 960,
+  "height": 540,
+  "bytes": 86504
  }
 }
