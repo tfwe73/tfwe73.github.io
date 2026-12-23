@@ -1438,5 +1438,65 @@
   "width": 960,
   "height": 540,
   "bytes": 196752
+ },
+ "korea-jinhae-gunhangje-cherry-blossom-busan-2n3d-plan": {
+  "file": "assets/photos/korea-jinhae-yeojwacheon-sakura.jpg",
+  "title": "File:Jinhae(鎮海) Cherry Blossom (6930760068).jpg",
+  "artist": "Sam Ng -LP",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Jinhae(%E9%8E%AE%E6%B5%B7)_Cherry_Blossom_(6930760068).jpg",
+  "alt": "鎮海の川沿いに咲く桜のトンネルと遊歩道",
+  "width": 960,
+  "height": 540,
+  "bytes": 200789
+ },
+ "spain-seville-granada-madrid-alhambra-4n6d-plan": {
+  "file": "assets/photos/spain-alhambra-granada-view.jpg",
+  "title": "File:Alhambra Granada Mirador san Nicolas.jpg",
+  "artist": "Jebulon",
+  "license": "Public domain",
+  "license_url": "pd",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Mirador_san_Nicolas.jpg",
+  "alt": "アルバイシンの展望台から望むアルハンブラ宮殿とグラナダの街",
+  "width": 960,
+  "height": 540,
+  "bytes": 96436
+ },
+ "vietnam-hanoi-sapa-fansipan-terrace-4n5d-plan": {
+  "file": "assets/photos/vietnam-sapa-terraces-rays.jpg",
+  "title": "File:Ray over terrace rice field in Sapa - Trung Chải..jpg",
+  "artist": "Phi Phi Hoang",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Ray_over_terrace_rice_field_in_Sapa_-_Trung_Ch%E1%BA%A3i..jpg",
+  "alt": "サパ・ムオンホア渓谷の棚田に差し込む朝の光",
+  "width": 960,
+  "height": 540,
+  "bytes": 71413
+ },
+ "philippines-bohol-chocolate-hills-tarsier-alona-3n5d-plan": {
+  "file": "assets/photos/philippines-bohol-chocolate-hills.jpg",
+  "title": "File:The Chocolate Hills in Bohol.jpg",
+  "artist": "rogel tura",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:The_Chocolate_Hills_in_Bohol.jpg",
+  "alt": "ボホール島カルメンに連なるチョコレートヒルズの円錐形の丘",
+  "width": 960,
+  "height": 540,
+  "bytes": 72978
+ },
+ "kyoto-daigo-yamashina-sakura-1n2d-plan": {
+  "file": "assets/photos/kyoto-daigoji-shidare-sakura.jpg",
+  "title": "File:Daigoji temple 05.jpg",
+  "artist": "Reggaeman",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Daigoji_temple_05.jpg",
+  "alt": "醍醐寺の境内に咲くしだれ桜と堂の屋根",
+  "width": 960,
+  "height": 540,
+  "bytes": 181965
  }
 }
