@@ -1558,5 +1558,65 @@
   "width": 960,
   "height": 540,
   "bytes": 140526
+ },
+ "usa-maui-haleakala-road-to-hana-whale-4n6d-plan": {
+  "file": "assets/photos/usa-maui-haleakala-sunrise.jpg",
+  "title": "File:Haleakala Sunrise Maui Hawaii Haleakala National Park - Flickr - Mferbfriske.jpg",
+  "artist": "Mferbfriske",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Haleakala_Sunrise_Maui_Hawaii_Haleakala_National_Park_-_Flickr_-_Mferbfriske.jpg",
+  "alt": "雲海に昇るハレアカラ山頂の日の出",
+  "width": 960,
+  "height": 540,
+  "bytes": 85945
+ },
+ "italy-naples-pompeii-capri-amalfi-4n6d-plan": {
+  "file": "assets/photos/italy-positano-amalfi-coast.jpg",
+  "title": "File:Positano (Italy) 01.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Positano_(Italy)_01.jpg",
+  "alt": "海から見上げるアマルフィ海岸ポジターノの街並み",
+  "width": 960,
+  "height": 540,
+  "bytes": 178135
+ },
+ "china-guilin-yangshuo-li-river-3n4d-plan": {
+  "file": "assets/photos/china-guilin-li-river-yangshuo.jpg",
+  "title": "File:1 li jiang guilin yangshuo 2011.jpg",
+  "artist": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:1_li_jiang_guilin_yangshuo_2011.jpg",
+  "alt": "漓江に連なるカルストの峰々と蛇行する川",
+  "width": 960,
+  "height": 540,
+  "bytes": 96427
+ },
+ "spain-mallorca-palma-soller-tramuntana-4n6d-plan": {
+  "file": "assets/photos/spain-mallorca-palma-cathedral.jpg",
+  "title": "File:Catedral de Santa María, Palma de Mallorca, España, 2022-10-06, DD 01-03 HDR.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Mar%C3%ADa,_Palma_de_Mallorca,_Espa%C3%B1a,_2022-10-06,_DD_01-03_HDR.jpg",
+  "alt": "夕暮れにライトアップされたパルマ大聖堂（ラ・セウ）",
+  "width": 960,
+  "height": 540,
+  "bytes": 80544
+ },
+ "nara-tsukigase-bairin-nabari-akame-1n2d-plan": {
+  "file": "assets/photos/nara-tsukigase-plum-valley.jpg",
+  "title": "File:Tsukigase 04.jpg",
+  "artist": "N yotarou",
+  "license": "CC BY 2.5",
+  "license_url": "cc-by-2.5",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Tsukigase_04.jpg",
+  "alt": "渓谷を見下ろす斜面に咲く月ヶ瀬梅林の紅梅と白梅",
+  "width": 960,
+  "height": 540,
+  "bytes": 137978
  }
 }
