@@ -1618,5 +1618,65 @@
   "width": 960,
   "height": 540,
   "bytes": 137978
+ },
+ "usa-kauai-napali-waimea-canyon-poipu-4n6d-plan": {
+  "file": "assets/photos/usa-kauai-kalalau-napali.jpg",
+  "title": "File:Kalalau Valley Na Pali Coast Kauai Hawaii (31339258397).jpg",
+  "artist": "dronepicr",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Kalalau_Valley_Na_Pali_Coast_Kauai_Hawaii_(31339258397).jpg",
+  "alt": "ナ・パリ・コーストのカララウ渓谷に連なる断崖と海岸",
+  "width": 960,
+  "height": 540,
+  "bytes": 111153
+ },
+ "australia-tasmania-hobart-port-arthur-freycinet-4n6d-plan": {
+  "file": "assets/photos/australia-tasmania-wineglass-bay.jpg",
+  "title": "File:Wineglass Bay Lookout.jpg",
+  "artist": "Juan Jose Basagoiti Mancera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Wineglass_Bay_Lookout.jpg",
+  "alt": "フレシネ国立公園の展望台から望むワイングラス・ベイとハザーズ山脈",
+  "width": 960,
+  "height": 540,
+  "bytes": 97192
+ },
+ "korea-yongpyong-ski-seoul-winter-2n3d-plan": {
+  "file": "assets/photos/korea-yongpyong-ski-slopes.jpg",
+  "title": "File:YongpyeongSki.jpg",
+  "artist": "Dittwjfsdgkvkdjg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:YongpyeongSki.jpg",
+  "alt": "雪に覆われたモナ龍平リゾートのゲレンデとリフト",
+  "width": 960,
+  "height": 540,
+  "bytes": 55045
+ },
+ "vietnam-dalat-highland-coffee-flower-4n5d-plan": {
+  "file": "assets/photos/vietnam-dalat-railway-station.jpg",
+  "title": "File:Dalat railway station (31489402388).jpg",
+  "artist": "Tran Anh Khoa (zorrotran)",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Dalat_railway_station_(31489402388).jpg",
+  "alt": "黄色い壁と三角屋根のダラット駅舎",
+  "width": 960,
+  "height": 540,
+  "bytes": 75177
+ },
+ "osaka-kobe-hatsumode-sumiyoshi-ikuta-nishinomiya-1n2d-plan": {
+  "file": "assets/photos/osaka-sumiyoshi-taisha-sorihashi.jpg",
+  "title": "File:Sumiyoshi-taisha, Sorihashi.jpg",
+  "artist": "Saigen Jiro",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Sumiyoshi-taisha,_Sorihashi.jpg",
+  "alt": "池に朱色の反橋を映す住吉大社の太鼓橋",
+  "width": 960,
+  "height": 540,
+  "bytes": 161015
  }
 }
