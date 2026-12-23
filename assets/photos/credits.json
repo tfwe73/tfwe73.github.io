@@ -1498,5 +1498,65 @@
   "width": 960,
   "height": 540,
   "bytes": 181965
+ },
+ "newzealand-auckland-rotorua-waitomo-hobbiton-4n6d-plan": {
+  "file": "assets/photos/newzealand-hobbiton-hobbit-holes.jpg",
+  "title": "File:Hobbit holes reflected in water.jpg",
+  "artist": "Jackie.lck",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Hobbit_holes_reflected_in_water.jpg",
+  "alt": "池に映るホビット村の緑の丘とホビット穴",
+  "width": 960,
+  "height": 540,
+  "bytes": 143225
+ },
+ "south-africa-cape-town-table-mountain-cape-point-5n7d-plan": {
+  "file": "assets/photos/south-africa-boulders-beach-penguins.jpg",
+  "title": "File:Penguins at Boulders Beach 04.jpg",
+  "artist": "Satdeep Gill",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach_04.jpg",
+  "alt": "ボルダーズビーチの白い砂浜に集まるアフリカペンギン",
+  "width": 960,
+  "height": 540,
+  "bytes": 82805
+ },
+ "oman-muscat-nizwa-wahiba-sands-4n6d-plan": {
+  "file": "assets/photos/oman-wahiba-sands-sunset.jpg",
+  "title": "File:Sunset in Wahiba Sands, Oman.jpg",
+  "artist": "Christoph Strässler",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Sunset_in_Wahiba_Sands,_Oman.jpg",
+  "alt": "夕日が差すワヒバ砂漠の赤い砂丘",
+  "width": 960,
+  "height": 540,
+  "bytes": 67525
+ },
+ "china-xian-terracotta-warriors-citywall-muslimquarter-3n4d-plan": {
+  "file": "assets/photos/china-xian-terracotta-army-pit1.jpg",
+  "title": "File:Terracotta Army, View of Pit 1.jpg",
+  "artist": "Jmhullot",
+  "license": "CC BY 3.0",
+  "license_url": "cc-by-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Terracotta_Army,_View_of_Pit_1.jpg",
+  "alt": "兵馬俑1号坑に整列する等身大の兵士の俑",
+  "width": 960,
+  "height": 540,
+  "bytes": 121625
+ },
+ "osaka-kyoto-ume-plum-blossom-1n2d-plan": {
+  "file": "assets/photos/osaka-kyoto-kitano-tenmangu-plum.jpg",
+  "title": "File:Plum trees Kitano Tenmangu.jpg",
+  "artist": "Japanexperterna.se",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Plum_trees_Kitano_Tenmangu.jpg",
+  "alt": "北野天満宮の境内に咲く紅梅と社殿",
+  "width": 960,
+  "height": 540,
+  "bytes": 140526
  }
 }
