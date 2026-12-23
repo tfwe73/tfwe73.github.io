@@ -1738,5 +1738,65 @@
   "width": 960,
   "height": 540,
   "bytes": 144523
+ },
+ "france-alsace-strasbourg-colmar-christmas-4n6d-plan": {
+  "file": "assets/photos/france-alsace-colmar-christmas.jpg",
+  "title": "File:20241002 Petite Venise Colmar 03.jpg",
+  "artist": "Flocci Nivis",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:20241002_Petite_Venise_Colmar_03.jpg",
+  "alt": "コルマールのプティット・ヴニス（小ベニス）に並ぶ木組みの家並みと運河",
+  "width": 960,
+  "height": 540,
+  "bytes": 137091
+ },
+ "netherlands-keukenhof-tulips-leiden-amsterdam-4n6d-plan": {
+  "file": "assets/photos/netherlands-keukenhof-tulips.jpg",
+  "title": "File:Keukenhof Garden1.jpg",
+  "artist": "Kent Wang",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Keukenhof_Garden1.jpg",
+  "alt": "キューケンホフ公園に咲く色とりどりのチューリップの花壇",
+  "width": 960,
+  "height": 540,
+  "bytes": 213153
+ },
+ "palau-rock-islands-jellyfish-lake-koror-4n5d-plan": {
+  "file": "assets/photos/palau-rock-islands-aerial.jpg",
+  "title": "File:Rock-Islands-Palau-1-2016-aerial-view-Luka-Peternel.jpg",
+  "artist": "Luka Peternel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Rock-Islands-Palau-1-2016-aerial-view-Luka-Peternel.jpg",
+  "alt": "青い海に浮かぶロックアイランドの緑の島々（空撮）",
+  "width": 960,
+  "height": 540,
+  "bytes": 120728
+ },
+ "nepal-kathmandu-pokhara-chitwan-5n7d-plan": {
+  "file": "assets/photos/nepal-sarangkot-annapurna-machapuchare.jpg",
+  "title": "File:View of Annapurna South and Machapuchare from Sarangkot, Nepal-WLV-1659.jpg",
+  "artist": "Bijay Chaurasia",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:View_of_Annapurna_South_and_Machapuchare_from_Sarangkot,_Nepal-WLV-1659.jpg",
+  "alt": "サランコットから望むアンナプルナ南峰とマチャプチャレ",
+  "width": 960,
+  "height": 540,
+  "bytes": 65306
+ },
+ "nara-todaiji-omizutori-nigatsudo-otaimatsu-1n2d-plan": {
+  "file": "assets/photos/nara-todaiji-omizutori-taimatsu.jpg",
+  "title": "File:Todaiji Syunie Nara JPN 001.JPG",
+  "artist": "ignis",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Todaiji_Syunie_Nara_JPN_001.JPG",
+  "alt": "東大寺二月堂の舞台で燃え上がるお松明",
+  "width": 960,
+  "height": 540,
+  "bytes": 74522
  }
 }
