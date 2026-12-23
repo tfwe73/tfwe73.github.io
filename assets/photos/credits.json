@@ -1678,5 +1678,65 @@
   "width": 960,
   "height": 540,
   "bytes": 161015
+ },
+ "thailand-koh-samui-angthong-chaweng-3n5d-plan": {
+  "file": "assets/photos/thailand-koh-samui-angthong-lake.jpg",
+  "title": "File:Mu Ko Ang Thong Marine Park - Salt Water Lake.jpg",
+  "artist": "Livingfilms23",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg",
+  "alt": "アントン海洋国立公園・コ・メーコー島のエメラルド色の湖（タレー・ナイ）と緑の断崖",
+  "width": 960,
+  "height": 540,
+  "bytes": 134153
+ },
+ "italy-sicily-palermo-taormina-etna-siracusa-4n6d-plan": {
+  "file": "assets/photos/italy-sicily-taormina-teatro.jpg",
+  "title": "File:Teatro Antico di Taormina (44895386195).jpg",
+  "artist": "Radek Kucharski",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Teatro_Antico_di_Taormina_(44895386195).jpg",
+  "alt": "夕日に照らされたタオルミーナ古代劇場の石段と海",
+  "width": 960,
+  "height": 540,
+  "bytes": 99396
+ },
+ "spain-tenerife-teide-masca-los-gigantes-4n6d-plan": {
+  "file": "assets/photos/spain-tenerife-teide-volcano.jpg",
+  "title": "File:Teide Volcano, Tenerife, Canary Islands, Spain, December 2025.jpg",
+  "artist": "Kawon Kez Sel",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Teide_Volcano,_Tenerife,_Canary_Islands,_Spain,_December_2025.jpg",
+  "alt": "冠雪したテイデ山の山頂と赤茶色の火山原",
+  "width": 960,
+  "height": 540,
+  "bytes": 148448
+ },
+ "poland-krakow-wieliczka-auschwitz-winter-3n5d-plan": {
+  "file": "assets/photos/poland-krakow-cloth-hall.jpg",
+  "title": "File:Kraków Cloth Hall, 3 Main Market Square, Old Town, Kraków, Poland.jpg",
+  "artist": "Igor123121",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Cloth_Hall,_3_Main_Market_Square,_Old_Town,_Krak%C3%B3w,_Poland.jpg",
+  "alt": "クラクフ中央市場広場の織物会館（スキェニツェ）と広場の銅像",
+  "width": 960,
+  "height": 540,
+  "bytes": 104234
+ },
+ "kyoto-nara-setsubun-yoshida-yasaka-kasuga-1n2d-plan": {
+  "file": "assets/photos/kyoto-nara-setsubun-yoshida-torii.jpg",
+  "title": "File:Yoshida-jinja (Kyoto), torii.jpg",
+  "artist": "Saigen Jiro",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Yoshida-jinja_(Kyoto),_torii.jpg",
+  "alt": "木々に囲まれた吉田神社の朱色の鳥居と石段",
+  "width": 960,
+  "height": 540,
+  "bytes": 144523
  }
 }
