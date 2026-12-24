@@ -1798,5 +1798,65 @@
   "width": 960,
   "height": 540,
   "bytes": 74522
+ },
+ "uzbekistan-tashkent-samarkand-bukhara-6n8d-plan": {
+  "file": "assets/photos/uzbekistan-registan-samarkand.jpg",
+  "title": "File:Registan 01.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Registan_01.jpg",
+  "alt": "青いタイルのマドラサが三方を囲むサマルカンドのレギスタン広場",
+  "width": 960,
+  "height": 540,
+  "bytes": 89935
+ },
+ "argentina-patagonia-perito-moreno-fitzroy-el-chalten-6n10d-plan": {
+  "file": "assets/photos/argentina-perito-moreno-glacier.jpg",
+  "title": "File:Perito Moreno Glacier 2023.jpg",
+  "artist": "Fernando",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_2023.jpg",
+  "alt": "氷の壁を湖面にせり出すアルゼンチン・ペリト・モレノ氷河",
+  "width": 960,
+  "height": 540,
+  "bytes": 103659
+ },
+ "slovenia-ljubljana-bled-postojna-4n6d-plan": {
+  "file": "assets/photos/slovenia-bled-island-castle.jpg",
+  "title": "File:Bled Island and Bled Castle, Slovenia, 20240504 0906 8331.jpg",
+  "artist": "Jakub Hałun",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Bled_Island_and_Bled_Castle,_Slovenia,_20240504_0906_8331.jpg",
+  "alt": "湖に浮かぶブレッド島と崖の上のブレッド城、背後にユリアンアルプス",
+  "width": 960,
+  "height": 540,
+  "bytes": 107921
+ },
+ "fiji-nadi-denarau-mamanuca-resort-5n7d-plan": {
+  "file": "assets/photos/fiji-mamanuca-monuriki.jpg",
+  "title": "File:Monuriki Island 20150108.jpg",
+  "artist": "KhufuOsiris",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Monuriki_Island_20150108.jpg",
+  "alt": "白い砂浜と青い海に囲まれたママヌカ諸島のモヌリキ島",
+  "width": 960,
+  "height": 540,
+  "bytes": 85841
+ },
+ "toyama-namerikawa-uozu-hotaruika-shinkiro-1n2d-plan": {
+  "file": "assets/photos/toyama-hotaruika.jpg",
+  "title": "File:Firefly Squid.jpg",
+  "artist": "Circe Denyer",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Firefly_Squid.jpg",
+  "alt": "青白い光を放つホタルイカ（富山湾の春の味覚）",
+  "width": 960,
+  "height": 540,
+  "bytes": 136176
  }
 }
