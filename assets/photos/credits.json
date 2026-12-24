@@ -1978,5 +1978,65 @@
   "width": 960,
   "height": 540,
   "bytes": 88601
+ },
+ "scotland-edinburgh-highlands-isle-of-skye-5n8d-plan": {
+  "file": "assets/photos/scotland-isle-of-skye-old-man-of-storr.jpg",
+  "title": "File:Isle of Skye - Old Man of Storr - 2020 - by Sanshiro Kubota.jpg",
+  "artist": "Sanshiro KUBOTA",
+  "license": "CC BY 2.0",
+  "license_url": "cc-by-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Isle_of_Skye_-_Old_Man_of_Storr_-_2020_-_by_Sanshiro_Kubota.jpg",
+  "alt": "スコットランド・スカイ島の尾根に立つ奇岩オールド・マン・オブ・ストールと遠くの海",
+  "width": 960,
+  "height": 540,
+  "bytes": 92601
+ },
+ "germany-berlin-potsdam-dresden-4n6d-plan": {
+  "file": "assets/photos/germany-berlin-brandenburg-gate.jpg",
+  "title": "File:Berlin, Brandenburger Tor -- 2019 -- 6331.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Berlin,_Brandenburger_Tor_--_2019_--_6331.jpg",
+  "alt": "青空の下、パリザー広場に建つドイツ・ベルリンのブランデンブルク門",
+  "width": 960,
+  "height": 540,
+  "bytes": 111309
+ },
+ "mexico-city-teotihuacan-guanajuato-6n8d-plan": {
+  "file": "assets/photos/mexico-city-palacio-de-bellas-artes.jpg",
+  "title": "File:Palacio de Bellas Artes, Ciudad de México, México, 2015-07-18, DD 10.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes,_Ciudad_de_M%C3%A9xico,_M%C3%A9xico,_2015-07-18,_DD_10.JPG",
+  "alt": "メキシコシティ中心部に建つ、黄色いドームが目印の芸術宮殿の全景",
+  "width": 960,
+  "height": 540,
+  "bytes": 149607
+ },
+ "usa-washington-dc-cherry-blossom-4n6d-plan": {
+  "file": "assets/photos/usa-washington-dc-jefferson-cherry-blossom.jpg",
+  "title": "File:Jefferson Memorial Cherry Blossoms Tidal Basin Washington DC.jpg",
+  "artist": "Jay Wald",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Jefferson_Memorial_Cherry_Blossoms_Tidal_Basin_Washington_DC.jpg",
+  "alt": "満開の桜越しにタイダル・ベイスンとジェファーソン記念堂を望むワシントンD.C.の春",
+  "width": 960,
+  "height": 540,
+  "bytes": 201109
+ },
+ "sapporo-snow-festival-odori-susukino-tsudome-1n2d-plan": {
+  "file": "assets/photos/sapporo-snow-festival-odori-snow-statue.jpg",
+  "title": "File:Snow fes. of Sapporo／札幌雪まつり大雪像２ - panoramio.jpg",
+  "artist": "T DMY",
+  "license": "CC BY 3.0",
+  "license_url": "cc-by-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Snow_fes._of_Sapporo/%E6%9C%AD%E5%B9%8C%E9%9B%AA%E3%81%BE%E3%81%A4%E3%82%8A%E5%A4%A7%E9%9B%AA%E5%83%8F%EF%BC%92_-_panoramio.jpg",
+  "alt": "さっぽろ雪まつりの大通会場にそびえる、城をかたどった大きな雪像",
+  "width": 960,
+  "height": 540,
+  "bytes": 70816
  }
 }

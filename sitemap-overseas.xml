@@ -744,4 +744,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/scotland-edinburgh-highlands-isle-of-skye-5n8d-plan.html</loc>
+    <lastmod>2026-12-22T21:15:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/germany-berlin-potsdam-dresden-4n6d-plan.html</loc>
+    <lastmod>2026-12-23T20:30:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/mexico-city-teotihuacan-guanajuato-6n8d-plan.html</loc>
+    <lastmod>2026-12-23T21:20:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/usa-washington-dc-cherry-blossom-4n6d-plan.html</loc>
+    <lastmod>2026-12-24T09:15:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
