@@ -2098,5 +2098,65 @@
   "width": 960,
   "height": 540,
   "bytes": 106432
+ },
+ "china-jiangnan-hangzhou-suzhou-wuzhen-5n7d-plan": {
+  "file": "assets/photos/china-hangzhou-leifeng-pagoda-west-lake.jpg",
+  "title": "File:Leifeng Pagoda on West Lake at Dusk.jpg",
+  "artist": "Yinweichen",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_on_West_Lake_at_Dusk.jpg",
+  "alt": "夕暮れの西湖に浮かぶ雷峰塔のシルエット",
+  "width": 960,
+  "height": 540,
+  "bytes": 61599
+ },
+ "chile-santiago-valparaiso-atacama-6n10d-plan": {
+  "file": "assets/photos/chile-atacama-valle-de-la-luna.jpg",
+  "title": "File:Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 171.JPG",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Valle_de_la_Luna,_San_Pedro_de_Atacama,_Chile,_2016-02-01,_DD_171.JPG",
+  "alt": "夕日が沈むチリ・アタカマ砂漠の月の谷（バジェ・デ・ラ・ルナ）",
+  "width": 960,
+  "height": 540,
+  "bytes": 45490
+ },
+ "tanzania-ngorongoro-serengeti-zanzibar-7n10d-plan": {
+  "file": "assets/photos/tanzania-ngorongoro-crater.jpg",
+  "title": "File:016 Divine light illuminating the Ngorongoro Crater Photo by Giles Laurent.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+  "alt": "朝の光が差し込むタンザニア・ンゴロンゴロ・クレーター",
+  "width": 960,
+  "height": 540,
+  "bytes": 53232
+ },
+ "costa-rica-arenal-monteverde-5n8d-plan": {
+  "file": "assets/photos/costa-rica-arenal-volcano-lake.jpg",
+  "title": "File:Volcán Arenal desde el lago Arenal.jpeg",
+  "artist": "Andresqsz",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Arenal_desde_el_lago_Arenal.jpeg",
+  "alt": "アレナル湖越しに望むコスタリカ・アレナル火山",
+  "width": 960,
+  "height": 540,
+  "bytes": 68440
+ },
+ "nara-sakurai-hasedera-tanzan-1n2d-plan": {
+  "file": "assets/photos/nara-sakurai-hasedera-hondo.jpg",
+  "title": "File:Hasedera Sakurai Nara pref58s5s4272.jpg",
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "license_url": "cc-by-2.5",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Hasedera_Sakurai_Nara_pref58s5s4272.jpg",
+  "alt": "奈良・桜井の長谷寺、山腹に建つ国宝の本堂と境内",
+  "width": 960,
+  "height": 540,
+  "bytes": 203586
  }
 }
