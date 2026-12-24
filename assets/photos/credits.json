@@ -1858,5 +1858,65 @@
   "width": 960,
   "height": 540,
   "bytes": 136176
+ },
+ "sweden-stockholm-kiruna-abisko-aurora-icehotel-6n8d-plan": {
+  "file": "assets/photos/sweden-abisko-aurora.jpg",
+  "title": "File:Aurora dancing in the Swedish Lapland sky.jpg",
+  "artist": "CangemiY",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Aurora_dancing_in_the_Swedish_Lapland_sky.jpg",
+  "alt": "スウェーデン・ラップランドの夜空に広がる緑色のオーロラと小さな山小屋",
+  "width": 960,
+  "height": 540,
+  "bytes": 43620
+ },
+ "bolivia-la-paz-uyuni-salt-flat-titicaca-6n9d-plan": {
+  "file": "assets/photos/bolivia-uyuni-salt-flat-reflection.jpg",
+  "title": "File:Watching Sunset Salar de Uyuni Bolivia Luca Galuzzi 2006.jpg",
+  "artist": "Luca Galuzzi (Lucag)",
+  "license": "CC BY-SA 2.5",
+  "license_url": "cc-by-sa-2.5",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Watching_Sunset_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006.jpg",
+  "alt": "夕焼けの空と人影を鏡のように映すウユニ塩湖の水鏡",
+  "width": 960,
+  "height": 540,
+  "bytes": 136938
+ },
+ "saipan-garapan-managaha-island-3n5d-plan": {
+  "file": "assets/photos/saipan-managaha-island.jpg",
+  "title": "File:Managaha SW 2014.JPG",
+  "artist": "Marcus Hsu",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Managaha_SW_2014.JPG",
+  "alt": "コバルトブルーの海に浮かぶ白砂と緑のマニャガハ島",
+  "width": 960,
+  "height": 540,
+  "bytes": 75683
+ },
+ "toyama-asahi-funakawa-shijuusou-1n2d-plan": {
+  "file": "assets/photos/toyama-asahi-funakawa-shijuusou.jpg",
+  "title": "File:Asahi Funagawa \"Spring Quartet\" 2022-04-09 b.jpg",
+  "artist": "くろふね",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Asahi_Funagawa_%22Spring_Quartet%22_2022-04-09_b.jpg",
+  "alt": "残雪の北アルプスを背景に、舟川の桜並木と菜の花が咲きそろう春の四重奏",
+  "width": 960,
+  "height": 540,
+  "bytes": 157507
+ },
+ "georgia-tbilisi-mtskheta-kazbegi-kakheti-5n7d-plan": {
+  "file": "assets/photos/georgia-gergeti-church-kazbek.jpg",
+  "title": "File:Gergeti Trinity Church and road 2023.jpg",
+  "artist": "Alexander Roumega",
+  "license": "Public domain",
+  "license_url": "public-domain",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church_and_road_2023.jpg",
+  "alt": "雪を残すコーカサス山脈を望む緑の丘の上に立つゲルゲティ三位一体教会",
+  "width": 960,
+  "height": 540,
+  "bytes": 96501
  }
 }
