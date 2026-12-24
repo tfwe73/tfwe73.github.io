@@ -1918,5 +1918,65 @@
   "width": 960,
   "height": 540,
   "bytes": 96501
+ },
+ "brazil-rio-carnival-sambadrome-copacabana-5n8d-plan": {
+  "file": "assets/photos/brazil-rio-carnival-sambadrome.jpg",
+  "title": "File:Samba schools parade carnival 2009 at rio de janeiro-brazil (53253947294).jpg",
+  "artist": "Wim Gevonden",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Samba_schools_parade_carnival_2009_at_rio_de_janeiro-brazil_(53253947294).jpg",
+  "alt": "リオのカーニバルで鮮やかな衣装をまとい、太鼓を鳴らして行進するサンバ学校の参加者",
+  "width": 960,
+  "height": 540,
+  "bytes": 136524
+ },
+ "ireland-dublin-galway-cliffs-of-moher-5n8d-plan": {
+  "file": "assets/photos/ireland-cliffs-of-moher.jpg",
+  "title": "File:Cliffs of Moher, Ireland 01.jpg",
+  "artist": "Holger Uwe Schmitt",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Moher,_Ireland_01.jpg",
+  "alt": "大西洋に切り立つ緑の断崖が連なるアイルランドのモハーの断崖",
+  "width": 960,
+  "height": 540,
+  "bytes": 147778
+ },
+ "denmark-copenhagen-odense-louisiana-5n7d-plan": {
+  "file": "assets/photos/denmark-copenhagen-nyhavn.jpg",
+  "title": "File:Nyhavn Copenhagen 2014 10.jpg",
+  "artist": "Julian Herzog",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Nyhavn_Copenhagen_2014_10.jpg",
+  "alt": "カラフルな家並みと木造の帆船が並ぶコペンハーゲン・ニューハウンの運河",
+  "width": 960,
+  "height": 540,
+  "bytes": 132663
+ },
+ "kenya-nairobi-masai-mara-safari-5n8d-plan": {
+  "file": "assets/photos/kenya-masai-mara-lions.jpg",
+  "title": "File:Lions Family Portrait Masai Mara.jpg",
+  "artist": "Benh LIEU SONG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Lions_Family_Portrait_Masai_Mara.jpg",
+  "alt": "ケニア・マサイマラ国立保護区で並んで寄り添うライオンの親子",
+  "width": 960,
+  "height": 540,
+  "bytes": 109828
+ },
+ "otaru-yukiakari-no-michi-canal-tenguyama-1n2d-plan": {
+  "file": "assets/photos/otaru-yukiakari-canal.jpg",
+  "title": "File:Otaru yukiakari no michi.jpg",
+  "artist": "欅",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Otaru_yukiakari_no_michi.jpg",
+  "alt": "小樽雪あかりの路の夜、運河沿いに灯るスノーキャンドルの明かり",
+  "width": 960,
+  "height": 540,
+  "bytes": 88601
  }
 }
