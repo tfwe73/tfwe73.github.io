@@ -2038,5 +2038,65 @@
   "width": 960,
   "height": 540,
   "bytes": 70816
+ },
+ "china-yunnan-kunming-dali-lijiang-6n8d-plan": {
+  "file": "assets/photos/china-yunnan-lijiang-old-town.jpg",
+  "title": "File:1 lijiang old town yulong xueshan 2012.jpg",
+  "artist": "chensiyuan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_yulong_xueshan_2012.jpg",
+  "alt": "麗江古城の甍の向こうにそびえる玉龍雪山",
+  "width": 960,
+  "height": 540,
+  "bytes": 121732
+ },
+ "vietnam-hue-imperial-city-tombs-perfume-river-3n4d-plan": {
+  "file": "assets/photos/vietnam-hue-imperial-city-hien-lam-pavilion.jpg",
+  "title": "File:Hue Imperial City - Hue1576.jpg",
+  "artist": "lumoplank",
+  "license": "CC0",
+  "license_url": "cc0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Hue_Imperial_City_-_Hue1576.jpg",
+  "alt": "フエ王宮（ダイノイ）内に建つ二層の顕臨閣",
+  "width": 960,
+  "height": 540,
+  "bytes": 120662
+ },
+ "malta-valletta-gozo-blue-grotto-4n6d-plan": {
+  "file": "assets/photos/malta-blue-grotto-sea-cave.jpg",
+  "title": "File:Cueva azul, Marsaxlokk, isla de Malta, Malta, 2021-08-21, DD 54-56 HDR.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Cueva_azul,_Marsaxlokk,_isla_de_Malta,_Malta,_2021-08-21,_DD_54-56_HDR.jpg",
+  "alt": "マルタ島南岸の青の洞門（ブルーグロット）と青く染まる海",
+  "width": 960,
+  "height": 540,
+  "bytes": 124782
+ },
+ "taiwan-sun-moon-lake-cingjing-nantou-2n3d-plan": {
+  "file": "assets/photos/taiwan-sun-moon-lake-mist.jpg",
+  "title": "File:Sun Moon Lake 日月潭 - panoramio (35).jpg",
+  "artist": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "license_url": "cc-by-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake_%E6%97%A5%E6%9C%88%E6%BD%AD_-_panoramio_(35).jpg",
+  "alt": "霧にかすむ山並みを映す日月潭の湖面",
+  "width": 960,
+  "height": 540,
+  "bytes": 99310
+ },
+ "shiga-otsu-ishiyamadera-miidera-biwako-canal-1n2d-plan": {
+  "file": "assets/photos/shiga-otsu-miidera-golden-hall.jpg",
+  "title": "File:Mii-dera Otsu Shiga pref01s5s4592.jpg",
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "license_url": "cc-by-2.5",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Mii-dera_Otsu_Shiga_pref01s5s4592.jpg",
+  "alt": "滋賀・大津の三井寺境内に建つ国宝の金堂",
+  "width": 960,
+  "height": 540,
+  "bytes": 106432
  }
 }
