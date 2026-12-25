@@ -2218,5 +2218,65 @@
   "width": 960,
   "height": 540,
   "bytes": 101249
+ },
+ "usa-alaska-fairbanks-aurora-chena-hot-springs-5n7d-plan": {
+  "file": "assets/photos/usa-alaska-fairbanks-aurora-night.jpg",
+  "title": "File:Aurora in Fairbanks.jpg",
+  "artist": "Karthik Sridharan",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Aurora_in_Fairbanks.jpg",
+  "alt": "フェアバンクスの夜空いっぱいに広がるオーロラ",
+  "width": 960,
+  "height": 540,
+  "bytes": 87709
+ },
+ "australia-perth-rottnest-pinnacles-swanvalley-4n6d-plan": {
+  "file": "assets/photos/australia-perth-rottnest-quokka.jpg",
+  "title": "File:Quokka near Caroline Thomson Cabins, July 2026.jpg",
+  "artist": "JamesHenstridge",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Quokka_near_Caroline_Thomson_Cabins,_July_2026.jpg",
+  "alt": "ロットネスト島の草地にたたずむクオッカ",
+  "width": 960,
+  "height": 540,
+  "bytes": 70679
+ },
+ "baltic-states-tallinn-riga-vilnius-5n7d-plan": {
+  "file": "assets/photos/estonia-tallinn-old-town-panorama.jpg",
+  "title": "File:Old town of Tallinn 06-03-2012.jpg",
+  "artist": "Ivar Leidus (Iifar)",
+  "license": "CC BY-SA 3.0 ee",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg",
+  "alt": "赤い屋根と尖塔が連なる世界遺産・タリン旧市街",
+  "width": 960,
+  "height": 540,
+  "bytes": 116380
+ },
+ "taiwan-penghu-magong-qimei-island-3n4d-plan": {
+  "file": "assets/photos/taiwan-penghu-great-bridge.jpg",
+  "title": "File:Penghu Great Bridge 20150619.jpg",
+  "artist": "翁維德 (Wei-Te Wong)",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Penghu_Great_Bridge_20150619.jpg",
+  "alt": "青い海を渡る白いアーチの澎湖跨海大橋",
+  "width": 960,
+  "height": 540,
+  "bytes": 102954
+ },
+ "kyoto-uji-fushimi-yodo-kawazu-sakura-1n2d-plan": {
+  "file": "assets/photos/kyoto-uji-byodoin-phoenix-hall.jpg",
+  "title": "File:Kyoto-Byodoin Phoenix Hall-xl.jpg",
+  "artist": "ganden",
+  "license": "CC BY 4.0",
+  "license_url": "cc-by-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Kyoto-Byodoin_Phoenix_Hall-xl.jpg",
+  "alt": "阿字池の水面に映る世界遺産・平等院鳳凰堂",
+  "width": 960,
+  "height": 540,
+  "bytes": 125184
  }
 }
