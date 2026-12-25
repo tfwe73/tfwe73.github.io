@@ -2398,5 +2398,65 @@
     "width": 960,
     "height": 540,
     "bytes": 129662
+  },
+  "namibia-sossusvlei-deadvlei-swakopmund-etosha-8n9d-plan": {
+    "file": "assets/photos/namibia-deadvlei-sossusvlei.jpg",
+    "title": "File:Dead Vlei, Sossusvlei, Namibia, 2018-08-06, DD 086.jpg",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "cc-by-sa-4.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Dead_Vlei,_Sossusvlei,_Namibia,_2018-08-06,_DD_086.jpg",
+    "alt": "青空の下、白い大地に立つ枯れたカメルソーンの木と、背後にそびえる赤い砂丘（ナミビア・デッドフレイ）",
+    "width": 960,
+    "height": 540,
+    "bytes": 56657
+  },
+  "bulgaria-sofia-rila-plovdiv-veliko-tarnovo-5n7d-plan": {
+    "file": "assets/photos/bulgaria-rila-monastery.jpg",
+    "title": "File:Bulgaria-03092 - Monastery of Saint Ivan of Rila (11051364936).jpg",
+    "artist": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "license_url": "cc-by-sa-2.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Bulgaria-03092_-_Monastery_of_Saint_Ivan_of_Rila_(11051364936).jpg",
+    "alt": "山あいに建ち、色鮮やかなフレスコ画と縞模様のアーチが並ぶリラ修道院の中庭",
+    "width": 960,
+    "height": 540,
+    "bytes": 161668
+  },
+  "kyrgyzstan-bishkek-burana-issyk-kul-karakol-jetioguz-5n7d-plan": {
+    "file": "assets/photos/kyrgyzstan-issyk-kul-lake.jpg",
+    "title": "File:Lake Issyk-Kul, Kyrgyzstan.jpg",
+    "artist": "Bgag",
+    "license": "CC0",
+    "license_url": "cc0-1.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Lake_Issyk-Kul,_Kyrgyzstan.jpg",
+    "alt": "青い水面と天山山脈の山並みの手前に、白い遊覧船と湖畔の町が広がるイシク・クル湖",
+    "width": 960,
+    "height": 540,
+    "bytes": 131382
+  },
+  "tunisia-tunis-carthage-sidi-bou-said-sousse-el-jem-4n6d-plan": {
+    "file": "assets/photos/tunisia-sidi-bou-said.jpg",
+    "title": "File:Sidi Bou Said, Tunisia, 19 March 2018 DSC 8005.jpg",
+    "artist": "Habib M'henni",
+    "license": "CC BY 4.0",
+    "license_url": "cc-by-4.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8005.jpg",
+    "alt": "白壁と青い扉の家並みと塔の向こうに、青い地中海と山影が広がるシディ・ブ・サイド",
+    "width": 960,
+    "height": 540,
+    "bytes": 93759
+  },
+  "yamagata-kaminoyama-onsen-kaminoyamajo-1n2d-plan": {
+    "file": "assets/photos/yamagata-kaminoyama-castle.jpg",
+    "title": "File:Kaminoyama Castle 20230806c.jpg",
+    "artist": "掬茶",
+    "license": "CC BY-SA 4.0",
+    "license_url": "cc-by-sa-4.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Kaminoyama_Castle_20230806c.jpg",
+    "alt": "青空の下、石垣と緑の斜面の上に白い三層の天守を構える上山城",
+    "width": 960,
+    "height": 540,
+    "bytes": 129779
   }
 }
