@@ -2158,5 +2158,65 @@
   "width": 960,
   "height": 540,
   "bytes": 203586
+ },
+ "china-guangdong-guangzhou-foshan-kaiping-3n4d-plan": {
+  "file": "assets/photos/china-guangzhou-kaiping-zili-diaolou.jpg",
+  "title": "File:Zilicun 2.jpg",
+  "artist": "Mx. Granger",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Zilicun_2.jpg",
+  "alt": "田園に並び立つ開平の碉楼（望楼）群—世界遺産・自力村",
+  "width": 960,
+  "height": 540,
+  "bytes": 142405
+ },
+ "mongolia-ulaanbaatar-terelj-gobi-6n7d-plan": {
+  "file": "assets/photos/mongolia-gobi-khongoryn-els-dunes.jpg",
+  "title": "File:Khongoryn Els 02.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Khongoryn_Els_02.jpg",
+  "alt": "なだらかな稜線を描くモンゴル・ゴビ砂漠のホンゴル砂丘",
+  "width": 960,
+  "height": 540,
+  "bytes": 127938
+ },
+ "portugal-madeira-funchal-levada-4n6d-plan": {
+  "file": "assets/photos/portugal-madeira-funchal-panorama.jpg",
+  "title": "File:Funchal (Madeira, Portugal), Ortsansicht -- 2025 -- 1307.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Ortsansicht_--_2025_--_1307.jpg",
+  "alt": "山と海に囲まれたマデイラ島フンシャルの街並み",
+  "width": 960,
+  "height": 540,
+  "bytes": 145303
+ },
+ "india-kerala-kochi-munnar-alappuzha-5n7d-plan": {
+  "file": "assets/photos/india-kerala-alappuzha-houseboat.jpg",
+  "title": "File:Kettuvallam(Boathouse) on the Backwaters..JPG",
+  "artist": "Rudolph.A.furtado",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Kettuvallam(Boathouse)_on_the_Backwaters..JPG",
+  "alt": "ケーララのバックウォーターを行くハウスボート（ケットゥヴァラム）",
+  "width": 960,
+  "height": 540,
+  "bytes": 76626
+ },
+ "shimane-hamada-mimata-onsen-iwami-1n2d-plan": {
+  "file": "assets/photos/shimane-hamada-iwami-tatamigaura.jpg",
+  "title": "File:Iwami Tatami-ga-ura.jpg",
+  "artist": "Suikotei",
+  "license": "CC BY-SA 4.0",
+  "license_url": "cc-by-sa-4.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Iwami_Tatami-ga-ura.jpg",
+  "alt": "畳を敷き詰めたような岩棚が広がる国指定天然記念物・石見畳ヶ浦",
+  "width": 960,
+  "height": 540,
+  "bytes": 101249
  }
 }
