@@ -2458,5 +2458,65 @@
     "width": 960,
     "height": 540,
     "bytes": 129779
+  },
+  "albania-tirana-berat-gjirokaster-saranda-butrint-5n7d-plan": {
+    "file": "assets/photos/albania-berat-old-city.jpg",
+    "title": "File:Berat 85.jpg",
+    "artist": "Arianit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "cc-by-sa-4.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Berat_85.jpg",
+    "alt": "山の斜面に白い壁と窓の家並みが重なるベラトの旧市街と、その奥にそびえる山（アルバニア）",
+    "width": 960,
+    "height": 540,
+    "bytes": 135309
+  },
+  "montenegro-kotor-perast-budva-durmitor-zabljak-4n6d-plan": {
+    "file": "assets/photos/montenegro-kotor-bay.jpg",
+    "title": "File:Kotor and Boka kotorska - view from city wall.jpg",
+    "artist": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "cc-by-sa-3.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Kotor_and_Boka_kotorska_-_view_from_city_wall.jpg",
+    "alt": "城壁の上から見下ろすコトルの赤い屋根の旧市街と、山に囲まれたコトル湾の青い海",
+    "width": 960,
+    "height": 540,
+    "bytes": 150234
+  },
+  "tahiti-moorea-borabora-lagoon-6n8d-plan": {
+    "file": "assets/photos/tahiti-bora-bora-otemanu.jpg",
+    "title": "File:Polynésie française.jpg",
+    "artist": "Julius_Silver",
+    "license": "CC0",
+    "license_url": "cc0-1.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Polyn%C3%A9sie_fran%C3%A7aise.jpg",
+    "alt": "青緑のラグーンに浮かぶ水上バンガローと、雲をまとってそびえるボラボラ島のオテマヌ山",
+    "width": 960,
+    "height": 540,
+    "bytes": 127472
+  },
+  "nara-horyuji-yamato-koriyama-shigisan-1n2d-plan": {
+    "file": "assets/photos/nara-horyuji-kondo-pagoda.jpg",
+    "title": "File:Horyu-ji45s2s4500.jpg",
+    "artist": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "cc-by-2.5",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Horyu-ji45s2s4500.jpg",
+    "alt": "青空の下、五重塔と金堂の屋根が連なる法隆寺の西院伽藍と、境内を歩く参拝者",
+    "width": 960,
+    "height": 540,
+    "bytes": 143741
+  },
+  "kazakhstan-almaty-charyn-kolsai-kaindy-6n8d-plan": {
+    "file": "assets/photos/kazakhstan-kolsai-lake.jpg",
+    "title": "File:Kolsai lake.jpg",
+    "artist": "Katariyakartikey",
+    "license": "CC0",
+    "license_url": "cc0-1.0",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Kolsai_lake.jpg",
+    "alt": "針葉樹の森と山の斜面に囲まれ、湖面に空と山を映すコルサイ湖（カザフスタン）",
+    "width": 960,
+    "height": 540,
+    "bytes": 119405
   }
 }
