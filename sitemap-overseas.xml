@@ -888,4 +888,28 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/norway-bergen-flam-naeroyfjord-oslo-5n7d-plan.html</loc>
+    <lastmod>2026-12-23T20:40:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/portugal-azores-sao-miguel-sete-cidades-furnas-4n6d-plan.html</loc>
+    <lastmod>2026-12-24T20:35:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/romania-bucharest-brasov-bran-peles-castle-4n6d-plan.html</loc>
+    <lastmod>2026-12-24T21:15:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tfwe73.github.io/posts/colombia-bogota-medellin-guatape-cartagena-6n8d-plan.html</loc>
+    <lastmod>2026-12-25T09:30:00+09:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
