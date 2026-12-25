@@ -2278,5 +2278,65 @@
   "width": 960,
   "height": 540,
   "bytes": 125184
+ },
+ "china-hainan-sanya-haikou-yalongbay-4n6d-plan": {
+  "file": "assets/photos/china-hainan-wuzhizhou-island.jpg",
+  "title": "File:Wuzhizhou Island - 01.jpg",
+  "artist": "Lovelanlan",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Wuzhizhou_Island_-_01.jpg",
+  "alt": "白い砂浜と青緑の海が広がる三亜・蜈支洲島",
+  "width": 960,
+  "height": 540,
+  "bytes": 67121
+ },
+ "newzealand-christchurch-tekapo-mountcook-akaroa-6n7d-plan": {
+  "file": "assets/photos/newzealand-tekapo-church-good-shepherd.jpg",
+  "title": "File:Church of the Good Sheperd. Lake Tekapo. (9752788036).jpg",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Church_of_the_Good_Sheperd._Lake_Tekapo._(9752788036).jpg",
+  "alt": "夕暮れに照らされたテカポ湖畔の善き羊飼いの教会",
+  "width": 960,
+  "height": 540,
+  "bytes": 79635
+ },
+ "malaysia-langkawi-skybridge-mangrove-beach-3n5d-plan": {
+  "file": "assets/photos/malaysia-langkawi-sky-bridge.jpg",
+  "title": "File:Langkawi Sky Bridge (November 2016).jpg",
+  "artist": "Engin Akyurt",
+  "license": "CC0",
+  "license_url": "cc0-1.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Langkawi_Sky_Bridge_(November_2016).jpg",
+  "alt": "マチンチャン山の森の上に架かるランカウイ・スカイブリッジ",
+  "width": 960,
+  "height": 540,
+  "bytes": 118972
+ },
+ "india-mumbai-goa-gateway-palolem-4n6d-plan": {
+  "file": "assets/photos/india-mumbai-gateway-of-india.jpg",
+  "title": "File:Gateway Of India.jpg",
+  "artist": "Joe Ravi",
+  "license": "CC BY-SA 3.0",
+  "license_url": "cc-by-sa-3.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Gateway_Of_India.jpg",
+  "alt": "ムンバイの海沿いに建つインド門（ゲートウェイ・オブ・インディア）",
+  "width": 960,
+  "height": 540,
+  "bytes": 70774
+ },
+ "tokyo-hachijojima-whale-freesia-onsen-1n2d-plan": {
+  "file": "assets/photos/tokyo-hachijojima-noboryu-view.jpg",
+  "title": "File:Hachijōjima as viewed from Noboryu peak.jpg",
+  "artist": "hirohiro akabane",
+  "license": "CC BY-SA 2.0",
+  "license_url": "cc-by-sa-2.0",
+  "descurl": "https://commons.wikimedia.org/wiki/File:Hachij%C5%8Djima_as_viewed_from_Noboryu_peak.jpg",
+  "alt": "登龍峠の展望台から望む八丈島の緑と青い海",
+  "width": 960,
+  "height": 540,
+  "bytes": 95009
  }
 }
